@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Grid2x2, Layers, List, PenTool, Plus, Search, Sparkles } from "lucide-react";
 import { ContactButton, Footer, Header, MotionLayer, RevealHeading } from "@/components/SiteChrome";
 import Interface, { type InterfaceSlug } from "@/components/Interface";
+import SocialLinks from "@/components/SocialLinks";
 
 type Project = {
   slug: InterfaceSlug;
@@ -110,6 +111,7 @@ export default function Home() {
                 </a>
                 <ContactButton className="quiet-cta">Let’s talk</ContactButton>
               </div>
+              <SocialLinks className="hero-socials" />
               <div className="hero-stats">
                 <div>
                   <strong>
