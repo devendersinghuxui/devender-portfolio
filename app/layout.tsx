@@ -1,0 +1,29 @@
+import type { Metadata, Viewport } from "next";
+import { GeistSans } from "geist/font/sans";
+import "@fontsource-variable/dm-sans";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: "Devender Singh — UX/UI & Product Designer",
+  description:
+    "UX/UI designer shaping clear digital experiences for SaaS, B2B and fintech products. Explore selected work, design decisions and interactive case studies.",
+  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en" className={GeistSans.variable} suppressHydrationWarning>
+      <body>
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
+        {children}
+      </body>
+    </html>
+  );
+}
