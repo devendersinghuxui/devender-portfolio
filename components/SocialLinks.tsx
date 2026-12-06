@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import gsap from "gsap";
 import { siBehance, siDribbble, siGithub } from "simple-icons";
 
 // LinkedIn is not part of simple-icons, so its path is inlined here.
@@ -15,9 +19,50 @@ export const SOCIAL_LINKS = [
   { label: "GitHub", href: "https://github.com/devendersinghuxui", path: siGithub.path },
 ];
 
+// Magnetic hover, from GSAP's "Dynamic tweens" demo (magnetic only, overwrite: true):
+// the button is pulled toward the cursor, the icon a little less, and both spring back on leave.
+const STRENGTH = 0.4;
+const ICON_STRENGTH = 0.24;
+
 export default function SocialLinks({ className = "" }: { className?: string }) {
+  const listRef = useRef<HTMLUListElement>(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+    if (!list) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia("(pointer: fine)").matches) return;
+
+    const cleanups = Array.from(list.querySelectorAll<HTMLLIElement>("li")).map((zone) => {
+      const btn = zone.querySelector<HTMLElement>("a");
+      const icon = zone.querySelector<HTMLElement>(".social-icon");
+      if (!btn || !icon) return () => {};
+
+      const onMove = (e: PointerEvent) => {
+        const rect = zone.getBoundingClientRect();
+        const x = gsap.utils.mapRange(rect.left, rect.right, -rect.width / 2, rect.width / 2, e.clientX);
+        const y = gsap.utils.mapRange(rect.top, rect.bottom, -rect.height / 2, rect.height / 2, e.clientY);
+        gsap.to(btn, { x: x * STRENGTH, y: y * STRENGTH, duration: 0.4, ease: "power2.out", overwrite: true });
+        gsap.to(icon, { x: x * ICON_STRENGTH, y: y * ICON_STRENGTH, duration: 0.4, ease: "power2.out", overwrite: true });
+      };
+      const onLeave = () => {
+        gsap.to([btn, icon], { x: 0, y: 0, duration: 0.7, ease: "elastic.out(1,0.4)", overwrite: true });
+      };
+
+      zone.addEventListener("pointermove", onMove);
+      zone.addEventListener("pointerleave", onLeave);
+      return () => {
+        zone.removeEventListener("pointermove", onMove);
+        zone.removeEventListener("pointerleave", onLeave);
+        gsap.killTweensOf([btn, icon]);
+      };
+    });
+
+    return () => cleanups.forEach((fn) => fn());
+  }, []);
+
   return (
-    <ul className={`social-links ${className}`} aria-label="Social profiles">
+    <ul ref={listRef} className={`social-links ${className}`} aria-label="Social profiles">
       {SOCIAL_LINKS.map((s) => (
         <li key={s.label}>
           <a href={s.href} target="_blank" rel="noreferrer" aria-label={`${s.label} (opens in new tab)`}>
