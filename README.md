@@ -20,7 +20,8 @@ npm run build && npm start
 ## Structure
 
 - `app/page.tsx` — homepage sections, project filters and grid/list toggle
-- `app/work/[slug]/page.tsx` — case study pages (AllayPay, Foodieland, Golf VX, OPD Saathi), static at build time
+- `app/work/[slug]/page.tsx` — case study pages (AllayPay, Foodieland, Golf VX), static at build time
+- `app/work/opd-saathi/` — the full OPD Saathi case study: `OpdSaathiContent.tsx` (all text and markup), `opd-saathi.css` (styles, scoped to `.opd-cs` with `oc-` class names), `OpdSaathiInteractions.tsx` (screen walkthrough and storyboard dialogs). Storyboard images are in `public/work/opd-saathi/`.
 - `lib/projects.ts` — all case study content in one place: edit text here
 - `components/SiteChrome.tsx` — Header, menu, contact dialog, footer, MotionLayer (all scroll and cursor animations)
 - `components/Interface.tsx` — product mockups; interactive in case studies (dark mode, recipe filters, golf modes, OPD walkthrough)
