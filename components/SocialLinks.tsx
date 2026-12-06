@@ -21,9 +21,15 @@ export default function SocialLinks({ className = "" }: { className?: string }) 
       {SOCIAL_LINKS.map((s) => (
         <li key={s.label}>
           <a href={s.href} target="_blank" rel="noreferrer" aria-label={`${s.label} (opens in new tab)`}>
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
-              <path d={s.path} />
-            </svg>
+            {/* Two copies of the icon: on hover the first slides out and the second slides in */}
+            <span className="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path d={s.path} />
+              </svg>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                <path d={s.path} />
+              </svg>
+            </span>
           </a>
         </li>
       ))}

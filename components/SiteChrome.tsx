@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Copy, Mail, Plus, X } from "lucide-react";
+import FooterTrail from "@/components/FooterTrail";
 
 const EMAIL = "devendersinghuxui@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/devender-singh-ux/";
@@ -371,6 +372,7 @@ export function MotionLayer() {
 export function Footer() {
   return (
     <footer id="contact">
+      <FooterTrail targetId="contact" />
       <div className="footer-top">
         <div>
           <span className="eyebrow reveal">HAVE A PRODUCT CHALLENGE IN MIND?</span>
