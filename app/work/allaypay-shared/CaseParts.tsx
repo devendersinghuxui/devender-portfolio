@@ -41,6 +41,7 @@ export function CaseHero({
   meta,
   links,
   cover,
+  caption = "Portfolio reconstruction with sample data. Not a production screenshot.",
   sibling,
 }: {
   eyebrow: string;
@@ -49,16 +50,19 @@ export function CaseHero({
   meta: [string, string][];
   links: [string, string][];
   cover: ReactNode;
-  sibling: { href: string; label: string };
+  caption?: string;
+  sibling?: { href: string; label: string };
 }) {
   return (
     <>
       <section className="ap-hero page-pad">
         <div className="ap-hero-top">
           <span className="eyebrow">{eyebrow}</span>
-          <Link href={sibling.href} className="ap-tag">
-            {sibling.label} <ArrowRight size={13} />
-          </Link>
+          {sibling && (
+            <Link href={sibling.href} className="ap-tag">
+              {sibling.label} <ArrowRight size={13} />
+            </Link>
+          )}
         </div>
         <h1>
           {name}
@@ -83,7 +87,7 @@ export function CaseHero({
       </section>
       <div className="ap-cover page-pad">
         <div className="ap-cover-frame">{cover}</div>
-        <p className="ap-caption">Portfolio reconstruction with sample data. Not a production screenshot.</p>
+        <p className="ap-caption">{caption}</p>
       </div>
     </>
   );

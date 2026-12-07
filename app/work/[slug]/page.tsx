@@ -10,7 +10,7 @@ type Params = { params: Promise<{ slug: string }> };
 
 // OPD Saathi and AllayPay have their own full case study pages under app/work/.
 export function generateStaticParams() {
-  return PROJECTS.filter((p) => !["opd-saathi", "allaypay", "allaypay-website"].includes(p.slug)).map((p) => ({ slug: p.slug }));
+  return PROJECTS.filter((p) => !["opd-saathi", "allaypay", "allaypay-website", "foodieland"].includes(p.slug)).map((p) => ({ slug: p.slug }));
 }
 
 export const dynamicParams = false;
