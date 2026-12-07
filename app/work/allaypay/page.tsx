@@ -2,20 +2,20 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Plus } from "lucide-react";
 import "@fontsource-variable/red-hat-display";
-import "./allaypay.css";
+import "../allaypay-shared/case.css";
 import { Footer, Header, MotionLayer } from "@/components/SiteChrome";
 import { getNextProject, getProject } from "@/lib/projects";
-import AllayPayContent from "./AllayPayContent";
+import PortalContent from "./PortalContent";
 
 const project = getProject("allaypay")!;
 
 export const metadata: Metadata = {
   title: `${project.name} — Case Study | Devender Singh`,
   description:
-    "AllayPay: designing a B2B partner portal for managing merchants and a B2C marketing website for business owners, connected by one design system.",
+    "AllayPay Partner Portal: research, proto-personas, journey mapping and competitive analysis behind a portal where agents manage merchants from prevet to residuals.",
 };
 
-export default function AllayPayPage() {
+export default function AllayPayPortalPage() {
   const next = getNextProject(project.slug);
 
   return (
@@ -28,7 +28,7 @@ export default function AllayPayPage() {
             Selected work <Plus size={15} />
           </Link>
         </div>
-        <AllayPayContent />
+        <PortalContent />
         <Link href={`/work/${next.slug}`} className="next-project page-pad" data-cursor="NEXT">
           <span className="eyebrow">KEEP EXPLORING</span>
           <div>
