@@ -1,4 +1,4 @@
-export type ProjectSlug = "allaypay" | "foodieland" | "golfvx" | "opd-saathi";
+export type ProjectSlug = "allaypay" | "allaypay-website" | "foodieland" | "golfvx" | "opd-saathi";
 
 export type Project = {
   slug: ProjectSlug;
@@ -37,12 +37,12 @@ export const PROJECTS: Project[] = [
   {
     slug: "allaypay",
     number: "01",
-    name: "AllayPay",
-    category: "B2B portal + B2C website · Fintech",
+    name: "AllayPay Portal",
+    category: "B2B · Partner portal · Fintech",
     kind: "Product design",
     color: "#e1ddff",
     title: "Making complex payment operations feel clear.",
-    short: "A partner portal for managing merchants, and a marketing website that explains payments to business owners.",
+    short: "A partner portal where agents follow every merchant from prevet to monthly residuals.",
     role: "Senior UX/UI Designer",
     tools: "Figma · Design systems · Prototyping",
     scope: "Enterprise portal + marketing website",
@@ -89,6 +89,34 @@ export const PROJECTS: Project[] = [
       "Check table usability with realistic record volumes and long labels.",
       "Continue accessibility checks across both themes.",
     ],
+  },
+  {
+    slug: "allaypay-website",
+    number: "02",
+    name: "AllayPay Website",
+    category: "B2C · Marketing website · Fintech",
+    kind: "Website redesign",
+    color: "#ffe1dd",
+    title: "Making payments easy to choose.",
+    short: "A website redesign that helps business owners find their path, see what they could save and ask for a quote.",
+    role: "Senior UX/UI Designer",
+    tools: "Figma · Research · Prototyping",
+    scope: "Website redesign",
+    status: "Client project",
+    overview: "Full case study at /work/allaypay-website.",
+    ownership: "",
+    problem: "",
+    constraint: "",
+    challengeTitle: "",
+    decisions: [],
+    exploreHint: "",
+    exploreCaption: DEFAULT_CAPTION,
+    frontendTitle: "",
+    frontend: "",
+    outcome: "",
+    reflection: "",
+    nextTitle: "",
+    next: [],
   },
   {
     slug: "foodieland",

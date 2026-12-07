@@ -19,10 +19,17 @@ type Project = {
 const PROJECTS: Project[] = [
   {
     slug: "allaypay",
-    name: "AllayPay",
-    category: "B2B portal + B2C website · Fintech",
+    name: "AllayPay Portal",
+    category: "B2B · Partner portal · Fintech",
     color: "#e1ddff",
-    short: "A partner portal for managing merchants, and a marketing website that explains payments to business owners.",
+    short: "A partner portal where agents follow every merchant from prevet to monthly residuals.",
+  },
+  {
+    slug: "allaypay-website",
+    name: "AllayPay Website",
+    category: "B2C · Marketing website · Fintech",
+    color: "#ffe1dd",
+    short: "A website redesign that helps business owners find their path, see what they could save and ask for a quote.",
   },
   {
     slug: "foodieland",
@@ -67,7 +74,7 @@ export default function Home() {
     (p) =>
       filter === "All work" ||
       (filter === "Product UX" && ["allaypay", "opd-saathi"].includes(p.slug)) ||
-      (filter === "Web experiences" && ["foodieland", "golfvx"].includes(p.slug)),
+      (filter === "Web experiences" && ["allaypay-website", "foodieland", "golfvx"].includes(p.slug)),
   );
 
   return (
@@ -218,7 +225,7 @@ export default function Home() {
                   onClick={() => setFilter(f)}
                 >
                   {f}
-                  {f === "All work" && <small>4</small>}
+                  {f === "All work" && <small>{PROJECTS.length}</small>}
                 </button>
               ))}
             </div>
@@ -254,10 +261,16 @@ export default function Home() {
                 data-cursor="VIEW"
               >
                 <div
-                  className={`project-visual${p.slug === "allaypay" ? " has-art" : ""}`}
+                  className={`project-visual${p.slug.startsWith("allaypay") ? " has-art" : ""}`}
                   style={{ ["--project-color" as string]: p.color }}
                 >
-                  {p.slug === "allaypay" ? <AllayPayArt /> : <Interface slug={p.slug} />}
+                  {p.slug === "allaypay" ? (
+                    <AllayPayArt focus="portal" />
+                  ) : p.slug === "allaypay-website" ? (
+                    <AllayPayArt focus="website" />
+                  ) : (
+                    <Interface slug={p.slug} />
+                  )}
                   <span className="card-label">{cardLabel(p.slug)}</span>
                   <span className="card-open">
                     <Plus size={23} />
