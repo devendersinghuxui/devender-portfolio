@@ -6,6 +6,7 @@ import { Grid2x2, Layers, List, PenTool, Plus, Search, Sparkles } from "lucide-r
 import { ContactButton, Footer, Header, MotionLayer, RevealHeading } from "@/components/SiteChrome";
 import Interface, { type InterfaceSlug } from "@/components/Interface";
 import AllayPayArt from "@/components/AllayPayArt";
+import FoodielandArt from "@/components/FoodielandArt";
 import SocialLinks from "@/components/SocialLinks";
 import Magnetic from "@/components/Magnetic";
 
@@ -35,9 +36,9 @@ const PROJECTS: Project[] = [
   {
     slug: "foodieland",
     name: "Foodieland",
-    category: "Consumer · Content platform",
-    color: "#deeff1",
-    short: "An image-rich recipe experience with clear categories, readable content and responsive layouts.",
+    category: "Front-end development · Events website · Next.js",
+    color: "#ffd23f",
+    short: "Rebuilding a food festival’s website from WordPress to Next.js, so new events are a data update, not a new page.",
   },
   {
     slug: "golfvx",
@@ -55,7 +56,7 @@ const PROJECTS: Project[] = [
   },
 ];
 
-const FILTERS = ["All work", "Product UX", "Web experiences"] as const;
+const FILTERS = ["All work", "Product UX", "Web experiences", "Development"] as const;
 type Filter = (typeof FILTERS)[number];
 
 const PHILOSOPHY =
@@ -63,7 +64,7 @@ const PHILOSOPHY =
 
 function cardLabel(slug: InterfaceSlug) {
   if (slug === "opd-saathi") return "SERVICE DESIGN CONCEPT";
-  if (slug === "foodieland") return "RESPONSIVE EXPERIENCE";
+  if (slug === "foodieland") return "FRONT-END DEVELOPMENT";
   return "CASE STUDY";
 }
 
@@ -75,7 +76,8 @@ export default function Home() {
     (p) =>
       filter === "All work" ||
       (filter === "Product UX" && ["allaypay", "opd-saathi"].includes(p.slug)) ||
-      (filter === "Web experiences" && ["allaypay-website", "foodieland", "golfvx"].includes(p.slug)),
+      (filter === "Web experiences" && ["allaypay-website", "foodieland", "golfvx"].includes(p.slug)) ||
+      (filter === "Development" && ["foodieland"].includes(p.slug)),
   );
 
   return (
@@ -266,13 +268,15 @@ export default function Home() {
                 data-cursor="VIEW"
               >
                 <div
-                  className={`project-visual${p.slug.startsWith("allaypay") ? " has-art" : ""}`}
+                  className={`project-visual${p.slug.startsWith("allaypay") ? " has-art" : ""}${p.slug === "foodieland" ? " has-art fl-card" : ""}`}
                   style={{ ["--project-color" as string]: p.color }}
                 >
                   {p.slug === "allaypay" ? (
                     <AllayPayArt focus="portal" />
                   ) : p.slug === "allaypay-website" ? (
                     <AllayPayArt focus="website" />
+                  ) : p.slug === "foodieland" ? (
+                    <FoodielandArt />
                   ) : (
                     <Interface slug={p.slug} />
                   )}
