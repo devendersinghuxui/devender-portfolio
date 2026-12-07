@@ -1170,12 +1170,12 @@ export default function OpdSaathiContent() {
                 </h3>
               </div>
               <div className="oc-chartrow">
-                <svg viewBox="0 0 160 108" role="img" aria-label="Patient frustrations: 53.8 percent Doctor waiting">
+                <svg viewBox="0 0 160 108" role="img" aria-label="Patient frustrations: 58.3 percent Doctor waiting">
                   <path d="M16 80 A64 64 0 0 1 144 80" fill="none" stroke="#edf0eb" strokeWidth="12" />
-                  <path d="M16 80 A64 64 0 0 1 144 80" pathLength="100" stroke="#007e75" fill="none" strokeWidth="12" strokeDasharray="53.0 100" strokeDashoffset="0" />
-                  <path d="M16 80 A64 64 0 0 1 144 80" pathLength="100" stroke="#48aa96" fill="none" strokeWidth="12" strokeDasharray="40.900000000000006 100" strokeDashoffset="-53.8" />
+                  <path d="M16 80 A64 64 0 0 1 144 80" pathLength="100" stroke="#007e75" fill="none" strokeWidth="12" strokeDasharray="57.5 100" strokeDashoffset="0" />
+                  <path d="M16 80 A64 64 0 0 1 144 80" pathLength="100" stroke="#48aa96" fill="none" strokeWidth="12" strokeDasharray="40.9 100" strokeDashoffset="-58.3" />
                   <text x="80" y="73" textAnchor="middle" fontFamily="Manrope,Arial" fontSize="25" fontWeight="800" fill="#1c1c1c">
-                    53.8%
+                    58.3%
                   </text>
                   <text x="80" y="91" textAnchor="middle" fontSize="8.5" fill="#56665d">
                     Doctor waiting
@@ -1188,7 +1188,7 @@ export default function OpdSaathiContent() {
                       Doctor waiting
                     </span>
                     <b>
-                      53.8%
+                      58.3%
                     </b>
                   </div>
                   <div>
@@ -1212,7 +1212,7 @@ export default function OpdSaathiContent() {
                 </div>
               </div>
               <div className="oc-finding">
-                Waiting for the doctor is the most-reported frustration, ahead of registration.
+                Waiting for the doctor (58.3%) frustrates more people than registration (41.7%), so the design had to go beyond a digital slip.
               </div>
             </article>
             <article className="oc-card oc-survey">
@@ -1654,7 +1654,7 @@ export default function OpdSaathiContent() {
               <strong>
                 Read these as early signals.
               </strong>
-              {" Each question received 12–13 responses, mostly from people aged 18–30, so the sample is small and exploratory. Arrival preference combines two similar options (58.3% + 8.3%). The frustration question adds up to 95.5% and is being re-checked against the original form."}
+              {" Each question received 12–13 responses, mostly from people aged 18–30, so the sample is small and exploratory. Arrival preference combines two similar options (58.3% + 8.3%). The frustration question received 12 responses."}
             </div>
           </div>
         </div>
@@ -1671,7 +1671,7 @@ export default function OpdSaathiContent() {
               A clearer next step.
             </h2>
             <p>
-              Four selected survey findings point toward advance registration, queue visibility and a more predictable visit.
+              We expected the registration slip to be the biggest pain point. The survey showed that waiting for the doctor hurts more, so live queue tracking and an arrival-time estimate became core features, not extras.
             </p>
           </div>
           <div className="oc-grid oc-four oc-insight-grid">
