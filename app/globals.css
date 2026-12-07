@@ -53,3 +53,10 @@ button,input:where([type=button],[type=reset],[type=submit]){-webkit-appearance:
 @media (max-width:1150px){.hero-portrait{width:min(300px,74%)}}
 @media (max-width:680px){.hero-art-portrait{height:430px}.hero-portrait{width:min(290px,72%);border-width:5px;border-radius:22px}.hero-art-portrait .note-research{top:18px;left:0}.hero-art-portrait .note-system{bottom:30px;right:0}}
 @media (prefers-reduced-motion:reduce){.hero-available i{animation:none}.hero-portrait,.hero-portrait img{transition:none}}
+
+/* Magnetic CTAs (GSAP): the wrapper adds a pull zone; CSS lift is replaced by the magnetic pull */
+.magnetic-zone{display:inline-flex;padding:12px;margin:-12px}
+.magnetic-zone.is-magnetic>.motion-cta{transition:box-shadow .35s var(--ease);will-change:transform}
+.magnetic-zone.is-magnetic>.motion-cta:hover{transform:none}
+.magnetic-zone.is-magnetic>.motion-cta>span{display:inline-block}
+.hero-actions .magnetic-zone{padding:6px;margin:-6px}
