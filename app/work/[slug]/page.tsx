@@ -8,9 +8,9 @@ import { PROJECTS, getNextProject, getProject } from "@/lib/projects";
 
 type Params = { params: Promise<{ slug: string }> };
 
-// OPD Saathi has its own full case study page at app/work/opd-saathi.
+// OPD Saathi and AllayPay have their own full case study pages under app/work/.
 export function generateStaticParams() {
-  return PROJECTS.filter((p) => p.slug !== "opd-saathi").map((p) => ({ slug: p.slug }));
+  return PROJECTS.filter((p) => p.slug !== "opd-saathi" && p.slug !== "allaypay").map((p) => ({ slug: p.slug }));
 }
 
 export const dynamicParams = false;

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
-import { siBehance, siDribbble, siGithub } from "simple-icons";
+import { siDribbble, siGithub, siInstagram } from "simple-icons";
 
 // LinkedIn is not part of simple-icons, so its path is inlined here.
 const LINKEDIN_PATH =
@@ -10,12 +10,11 @@ const LINKEDIN_PATH =
 
 /*
  * Edit your profile links here.
- * TODO: replace the Behance and Dribbble placeholder URLs with your real profiles.
  */
 export const SOCIAL_LINKS = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/devender-singh-ux/", path: LINKEDIN_PATH },
-  { label: "Behance", href: "https://www.behance.net/yourhandle", path: siBehance.path },
-  { label: "Dribbble", href: "https://dribbble.com/yourhandle", path: siDribbble.path },
+  { label: "Dribbble", href: "https://dribbble.com/devendersingh385", path: siDribbble.path },
+  { label: "Instagram", href: "https://www.instagram.com/uxbydevender/", path: siInstagram.path },
   { label: "GitHub", href: "https://github.com/devendersinghuxui", path: siGithub.path },
 ];
 

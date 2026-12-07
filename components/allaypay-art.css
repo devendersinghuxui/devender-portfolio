@@ -1,0 +1,83 @@
+/* AllayPay cover art. All sizes are em-based off .ap-stage, which scales with its container. */
+.ap-art{position:absolute;inset:0;container-type:size;overflow:hidden;color:#1e1b4b;font-family:var(--font-sans);
+  background:
+    radial-gradient(60% 70% at 18% 20%,#6d6ff7 0,#6d6ff700 60%),
+    radial-gradient(45% 55% at 92% 95%,#f7645a8c 0,#f7645a00 65%),
+    radial-gradient(50% 60% at 85% 10%,#2b4bff80 0,#2b4bff00 60%),
+    linear-gradient(150deg,#3b3ab5 0%,#1c1a5c 55%,#120f3a 100%)}
+.ap-art:before{content:"";position:absolute;inset:0;opacity:.35;
+  background-image:radial-gradient(#ffffff40 1px,transparent 1.2px);background-size:18px 18px;
+  -webkit-mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 50%,#000,transparent)}
+.ap-stage{position:absolute;left:50%;top:50%;width:60em;height:40em;transform:translate(-50%,-50%);font-size:min(1.62cqw,2.6cqh)}
+.ap-ring{position:absolute;left:17em;top:3em;width:34em;height:34em;border-radius:50%;
+  background:conic-gradient(from 200deg,#f7645a,#ff9a7a,#8b8dff,#2b4bff,#5d5fef,#f7645a);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 1.6em),#000 calc(100% - 1.5em));
+  mask:radial-gradient(farthest-side,transparent calc(100% - 1.6em),#000 calc(100% - 1.5em));
+  opacity:.75;filter:blur(.15em);animation:ap-spin 40s linear infinite}
+
+/* Portal (B2B) */
+.ap-portal{position:absolute;left:4em;top:6.5em;width:35em;height:24.5em;display:flex;background:#fff;border-radius:1.2em;overflow:hidden;
+  box-shadow:0 2.5em 4em -1.5em #0a0830b3,0 0 0 .1em #ffffff30;transition:transform 1s var(--ease)}
+.ap-portal aside{width:10.5em;background:#f5f5ff;border-right:.08em solid #e6e6f6;padding:1.4em 1em;display:flex;flex-direction:column;gap:.45em}
+.ap-portal aside b{display:flex;align-items:center;gap:.5em;font-size:.95em;font-weight:700;margin-bottom:.9em;white-space:nowrap}
+.ap-logo{width:1.4em;height:1.4em;border-radius:.4em;background:linear-gradient(135deg,#5d5fef,#f7645a);display:block}
+.ap-portal aside span{display:flex;align-items:center;gap:.6em;font-size:.82em;color:#6b6a8c;padding:.55em .7em;border-radius:.6em}
+.ap-portal aside span em{width:.55em;height:.55em;border-radius:.2em;background:#cfd0f4}
+.ap-portal aside span.on{background:#5d5fef;color:#fff;font-weight:600}
+.ap-portal aside span.on em{background:#fff}
+.ap-portal-main{flex:1;padding:1.6em 1.7em;display:flex;flex-direction:column;min-width:0}
+.ap-portal-head{display:flex;justify-content:space-between;align-items:flex-start}
+.ap-portal-head small{display:block;font-size:.62em;letter-spacing:.1em;color:#8a89a8;font-weight:600}
+.ap-portal-head strong{display:block;font-size:2.1em;letter-spacing:-.04em;line-height:1.2;font-weight:700;color:#1e1b4b}
+.ap-up{font-size:.72em;font-weight:700;color:#0e9f6e;background:#dcf7ea;padding:.35em .7em;border-radius:2em}
+.ap-chart{width:100%;height:6.4em;margin:.8em 0 1em}
+.ap-rows{display:flex;flex-direction:column;gap:.5em}
+.ap-rows>div{display:flex;align-items:center;gap:.7em;padding:.55em .7em;border:.08em solid #ececf7;border-radius:.7em;font-size:.8em}
+.ap-rows>div>i{width:1.6em;height:1.6em;border-radius:50%;background:linear-gradient(135deg,#e1ddff,#c9cbff);flex-shrink:0}
+.ap-rows span{flex:1;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ap-rows em{font-style:normal;font-size:.82em;font-weight:700;padding:.25em .7em;border-radius:2em}
+.ap-rows em.live{background:#dcf7ea;color:#0e8a5f}.ap-rows em.review{background:#fff1d6;color:#a8650a}.ap-rows em.ok{background:#e4e4ff;color:#4446d8}
+
+/* Website (B2C) */
+.ap-site{position:absolute;left:35.5em;top:10em;width:21em;height:25em;background:#16134a;border-radius:1.2em;overflow:hidden;color:#fff;
+  box-shadow:0 2.5em 4em -1.5em #05031fcc,0 0 0 .1em #ffffff26;transition:transform 1s var(--ease)}
+.ap-site-bar{display:flex;align-items:center;gap:.35em;padding:.8em 1em;background:#0f0d36;font-size:.65em;color:#a9a8d6}
+.ap-site-bar i{width:.6em;height:.6em;border-radius:50%;background:#3a3880}
+.ap-site-bar span{margin-left:.8em;background:#1f1c5c;padding:.25em 1em;border-radius:1em}
+.ap-site-body{padding:1.5em 1.5em}
+.ap-site-body small{font-size:.6em;letter-spacing:.14em;color:#a9a8ff;font-weight:600}
+.ap-site-body h4{font-size:1.75em;line-height:1.12;letter-spacing:-.04em;font-weight:700;margin:.45em 0 .7em}
+.ap-site-body h4 span{color:#f7645a;display:block}
+.ap-site-cta{display:flex;gap:.6em}
+.ap-site-cta b{font-size:.68em;font-weight:700;padding:.75em 1.2em;border-radius:2em;background:#f7645a}
+.ap-site-cta b+b{background:#2b4bff}
+.ap-calc{margin-top:1.4em;background:#ffffff12;border:.08em solid #ffffff1f;border-radius:.9em;padding:1em}
+.ap-calc small{display:block;font-size:.6em;letter-spacing:.04em;color:#c9c8f0}
+.ap-calc strong{display:block;font-size:1.5em;font-weight:700;letter-spacing:-.03em;margin:.1em 0 .6em}
+.ap-slider{height:.4em;border-radius:1em;background:#ffffff26;position:relative}
+.ap-slider span{position:absolute;left:0;top:0;bottom:0;width:62%;border-radius:1em;background:linear-gradient(90deg,#5d5fef,#f7645a)}
+.ap-slider span:after{content:"";position:absolute;right:-.55em;top:50%;width:1.1em;height:1.1em;border-radius:50%;background:#fff;transform:translateY(-50%);box-shadow:0 0 0 .3em #f7645a55}
+
+/* Floating chips */
+.ap-chip{position:absolute;display:flex;align-items:center;gap:.5em;white-space:nowrap;font-size:.78em;font-weight:600;padding:.65em 1.05em;border-radius:3em;
+  background:#ffffffeb;color:#1e1b4b;box-shadow:0 1em 2em -.8em #0a083099;animation:ap-float 6s ease-in-out infinite}
+.ap-chip>span{width:1.5em;height:1.5em;border-radius:50%;display:grid;place-items:center;background:#0e9f6e;color:#fff}
+.ap-chip-b{background:#1e1b4b;color:#fff;animation-delay:-2s}
+.ap-chip-c{background:#ffffff1f;color:#fff;border:.08em solid #ffffff40;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation-delay:-4s}
+.ap-chip-a{left:calc(33em/.78);top:calc(5em/.78)}
+.ap-chip-b{left:calc(45em/.78);top:calc(6.5em/.78)}
+.ap-chip-c{left:calc(5.2em/.78);top:calc(33.2em/.78)}
+
+/* Hover (homepage card) */
+.project-card:hover .ap-portal{transform:translate(-.8em,-.4em)}
+.project-card:hover .ap-site{transform:translate(.8em,-.8em) rotate(1.5deg)}
+
+/* Cover variant (case study hero) */
+.ap-art-cover .ap-stage{font-size:min(1.45cqw,2.25cqh)}
+
+@keyframes ap-spin{to{rotate:360deg}}
+@keyframes ap-float{0%,to{translate:0 0}50%{translate:0 -.5em}}
+@media (prefers-reduced-motion:reduce){.ap-ring,.ap-chip{animation:none}.ap-portal,.ap-site{transition:none}}
+
+/* Homepage card: light label on the dark art */
+.project-visual.has-art .card-label{color:#fff;opacity:.85}
