@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Copy, Mail, Plus, X } from "lucide-react";
 import FooterTrail from "@/components/FooterTrail";
+import Magnetic from "@/components/Magnetic";
 
 const EMAIL = "devendersinghuxui@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/devender-singh-ux/";
@@ -34,9 +35,11 @@ export function RevealHeading({
 export function ContactButton({
   className = "",
   children = "Let’s talk",
+  magnetic = false,
 }: {
   className?: string;
   children?: ReactNode;
+  magnetic?: boolean;
 }) {
   const [copied, setCopied] = useState(false);
   const [open, setOpen] = useState(false);
@@ -51,12 +54,17 @@ export function ContactButton({
         setCopyFailed(false);
       }}
     >
-      <Dialog.Trigger asChild>
-        <button className={`motion-cta ${className}`}>
-          <span>{children}</span>
-          <Plus size={18} />
-        </button>
-      </Dialog.Trigger>
+      {(() => {
+        const trigger = (
+          <Dialog.Trigger asChild>
+            <button className={`motion-cta ${className}`}>
+              <span>{children}</span>
+              <Plus size={18} />
+            </button>
+          </Dialog.Trigger>
+        );
+        return magnetic ? <Magnetic>{trigger}</Magnetic> : trigger;
+      })()}
       <Dialog.Portal>
         <Dialog.Overlay className="contact-shade" />
         <Dialog.Content className="contact-dialog">
@@ -165,7 +173,7 @@ export function Header() {
           ))}
         </nav>
         <div className="header-actions">
-          <ContactButton />
+          <ContactButton magnetic />
           <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
             <Dialog.Trigger asChild>
               <button
@@ -379,7 +387,7 @@ export function Footer() {
           <RevealHeading>Let’s make it feel simple.</RevealHeading>
           <p className="reveal">Thoughtful UX. Clear interfaces. A better way forward.</p>
         </div>
-        <ContactButton>Start a conversation</ContactButton>
+        <ContactButton magnetic>Start a conversation</ContactButton>
       </div>
       <div className="footer-bottom">
         <Link className="footer-name" href="/">

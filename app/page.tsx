@@ -7,6 +7,7 @@ import { ContactButton, Footer, Header, MotionLayer, RevealHeading } from "@/com
 import Interface, { type InterfaceSlug } from "@/components/Interface";
 import AllayPayArt from "@/components/AllayPayArt";
 import SocialLinks from "@/components/SocialLinks";
+import Magnetic from "@/components/Magnetic";
 
 type Project = {
   slug: InterfaceSlug;
@@ -113,11 +114,15 @@ export default function Home() {
                 and fintech products.
               </p>
               <div className="hero-actions">
-                <a className="motion-cta" href="#work">
-                  <span>Explore my work</span>
-                  <Plus size={18} />
-                </a>
-                <ContactButton className="quiet-cta">Let’s talk</ContactButton>
+                <Magnetic>
+                  <a className="motion-cta" href="#work">
+                    <span>Explore my work</span>
+                    <Plus size={18} />
+                  </a>
+                </Magnetic>
+                <ContactButton className="quiet-cta" magnetic>
+                  Let’s talk
+                </ContactButton>
               </div>
               <SocialLinks className="hero-socials" />
               <div className="hero-stats">
