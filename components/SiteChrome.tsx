@@ -6,6 +6,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { Check, Copy, Mail, Plus, X } from "lucide-react";
 import FooterTrail from "@/components/FooterTrail";
 import Magnetic from "@/components/Magnetic";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const EMAIL = "devendersinghuxui@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/devender-singh-ux/";
@@ -173,6 +174,7 @@ export function Header() {
           ))}
         </nav>
         <div className="header-actions">
+          <ThemeToggle />
           <ContactButton magnetic />
           <Dialog.Root open={menuOpen} onOpenChange={setMenuOpen}>
             <Dialog.Trigger asChild>

@@ -1,0 +1,148 @@
+/*
+ * Dark theme. Turned on by <html data-theme="dark"> (theme toggle in the header, or the system setting).
+ * Product mockups (portal, phones, wireframes, AllayPay art) keep their own light look on purpose.
+ */
+html[data-theme="dark"]{
+  --bg:#0e0d18;--surface:#16152a;--surface-2:#1c1a33;--text:#ecebf6;--muted:#a9a7c0;--line:#2b2945;
+  --accent:#a196ff;--tint:#241f4a;--btn:#5b4cf0;color-scheme:dark
+}
+html[data-theme="dark"] body{background:var(--bg)}
+html[data-theme="dark"] ::selection{color:#fff;background:#4b3fd1}
+
+/* Header */
+html[data-theme="dark"] .site-header{background:#0e0d18e6}
+html[data-theme="dark"] .is-scrolled{background:0 0}
+html[data-theme="dark"] .is-scrolled .header-inner{background:#17162bf0;border-color:#2b2945;box-shadow:0 8px 40px #0006}
+
+/* Buttons keep a deep purple so white text stays readable */
+html[data-theme="dark"] .motion-cta{background:var(--btn)}
+html[data-theme="dark"] .motion-cta:hover{box-shadow:0 8px 22px #5b4cf055}
+html[data-theme="dark"] .quiet-cta{background:0 0;color:var(--text);border-color:#3a3760}
+html[data-theme="dark"] .quiet-cta:before{background:#2a2556}
+html[data-theme="dark"] .skip-link,html[data-theme="dark"] .not-found a{background:var(--btn)}
+
+/* Hero */
+html[data-theme="dark"] .hero{background:var(--bg)}
+@supports (color:color-mix(in lab, red, red)){html[data-theme="dark"] .hero{background:color-mix(in srgb,#0e0d18 calc(100% - var(--hero-scroll)*100%),#1b1838)}}
+html[data-theme="dark"] .hero-stats>div+div{border-left-color:var(--line)}
+html[data-theme="dark"] .hero-orbit{background:radial-gradient(#2a2460 0,#0000 70%);border-color:#2f2b55}
+html[data-theme="dark"] .hero-orbit:before{border-color:#2f2b55}
+html[data-theme="dark"] .floating-note{background:var(--surface-2);border-color:#2f2c4d;box-shadow:0 14px 40px #0007}
+html[data-theme="dark"] .hero-portrait{border-color:#1f1d38;box-shadow:0 45px 80px -40px #000c,0 0 0 1px #2f2b55}
+html[data-theme="dark"] .hero-available{background:#16152ae6;color:var(--text)}
+html[data-theme="dark"] .scroll-hint>span{border-color:#4a4770}
+html[data-theme="dark"] .social-links a{border-color:#34315a}
+
+/* Marquee, work grid */
+html[data-theme="dark"] .marquee{background:#141327}
+html[data-theme="dark"] .filters button.active{background:var(--text);color:#14132a}
+html[data-theme="dark"] .filters button.active small{background:#14132a1f}
+html[data-theme="dark"] .view-toggle button.active{background:var(--surface-2);box-shadow:0 2px 8px #0006}
+@supports (color:color-mix(in lab, red, red)){
+  html[data-theme="dark"] .project-visual{background:color-mix(in srgb,var(--project-color) 22%,#17162b)}
+  html[data-theme="dark"] .case-visual,html[data-theme="dark"] .interactive-stage{background:color-mix(in srgb,var(--case-color) 20%,#17162b)}
+}
+html[data-theme="dark"] .project-visual:not(.has-art) .card-label{color:#d9d5f5}
+html[data-theme="dark"] .card-open{background:var(--surface-2);color:var(--text)}
+html[data-theme="dark"] .project-card:hover .project-visual{box-shadow:0 35px 55px -30px #000}
+
+/* Story, about, rails, footer */
+html[data-theme="dark"] .scroll-story{background:#16142e}
+html[data-theme="dark"] .cap-icon{border-color:#3a3470}
+html[data-theme="dark"] .bottom-rail{background:var(--btn)}
+html[data-theme="dark"] footer{background:#121124}
+html[data-theme="dark"] .footer-top{border-bottom-color:var(--line)}
+html[data-theme="dark"] .contact-dialog{background:var(--surface);border-color:var(--line);box-shadow:0 30px 100px #000a}
+html[data-theme="dark"] .dialog-close{background:#25233f;color:var(--text)}
+html[data-theme="dark"] .contact-link{border-color:#3a3470}
+html[data-theme="dark"] .menu-overlay{background:#2a2160}
+
+/* Case study template */
+html[data-theme="dark"] .case-nav{background:#0e0d18ef}
+html[data-theme="dark"] .challenge-section{background:#17152e}
+html[data-theme="dark"] .explore-section{background:#131226}
+html[data-theme="dark"] .cover-caption{color:#cfcbe9}
+html[data-theme="dark"] .interactive-stage{border-color:#ffffff0f}
+
+/* AllayPay case studies */
+html[data-theme="dark"] .ap-cs{--ap-tint:#221f45;--ap-navy:#ecebf6}
+html[data-theme="dark"] .ap-cs :is(.ap-glance article,.ap-module,.ap-decisions article,.ap-web-card:not(.ap-web-calc),.ap-swatches>div,.ap-type,.ap-components,.ap-brief-list div,.ap-methods article,.ap-insights article,.ap-personas article,.ap-journey,.ap-comp-wrap,.ap-hmw-list,.ap-sm-col>span){background:var(--surface);border-color:var(--line)}
+html[data-theme="dark"] .ap-cs .ap-tint{background:#121126}
+html[data-theme="dark"] .ap-cs .ap-dark{background:#0a0916}
+html[data-theme="dark"] .ap-cs .ap-duo-b2b{background:#1d1a40}
+html[data-theme="dark"] .ap-cs .ap-duo dl>div{border-top-color:#ffffff1a}
+html[data-theme="dark"] .ap-cs :is(.ap-duo-b2c,.ap-web-calc,.ap-brief blockquote,.ap-statement,.ap-takeaways article){background:#211d52;border-color:#211d52}
+html[data-theme="dark"] .ap-cs .ap-flow li:last-child .ap-module{background:#2b2570;border-color:#2b2570}
+html[data-theme="dark"] .ap-cs .ap-one{background:var(--surface-2);color:var(--text)}
+html[data-theme="dark"] .ap-cs .ap-one small{color:var(--muted)}
+html[data-theme="dark"] .ap-cs .ap-web-no{color:#2a2747}
+html[data-theme="dark"] .ap-cs .ap-programs>div{background:#1c1a36;border-color:#2e2a52}
+html[data-theme="dark"] .ap-cs .ap-note{background:#2a2311;border-color:#4a3d19;color:#ecd9a6}
+html[data-theme="dark"] .ap-cs .ap-q-says{background:#221f4a}
+html[data-theme="dark"] .ap-cs .ap-q-thinks{background:#3a1f22}
+html[data-theme="dark"] .ap-cs .ap-q-does{background:#12302a}
+html[data-theme="dark"] .ap-cs .ap-q-feels{background:#33290f}
+html[data-theme="dark"] .ap-cs .ap-empathy-center{background:#5b4cf0;box-shadow:0 0 0 10px var(--bg)}
+html[data-theme="dark"] .ap-cs .ap-j-label,html[data-theme="dark"] .ap-cs .ap-comp thead th{background:#1a1830}
+html[data-theme="dark"] .ap-cs .ap-j-opp{background:#1c1a3a;color:#c5beff!important}
+html[data-theme="dark"] .ap-cs .ap-j-pain{color:#ff9b8f!important}
+html[data-theme="dark"] .ap-cs .ap-j-curve{color:#4b4590}
+html[data-theme="dark"] .ap-cs .ap-j-curve i{border-color:var(--surface)}
+html[data-theme="dark"] .ap-cs .ap-j-stage em{background:#5b4cf0}
+html[data-theme="dark"] .ap-cs .ap-comp .ours{background:#1f1c42}
+html[data-theme="dark"] .ap-cs .ap-comp thead .ours{background:#5b4cf0}
+html[data-theme="dark"] .ap-cs .ap-then{background:#221f45;color:var(--text)}
+html[data-theme="dark"] .ap-cs .ap-sm-root{background:#5b4cf0}
+html[data-theme="dark"] .ap-cs :is(.ap-sm-line,.ap-sm-row:before,.ap-sm-col:before){background:#3a3660}
+html[data-theme="dark"] .ap-cs .ap-tradeoff{border-top-color:#38345e}
+html[data-theme="dark"] .ap-cs .ap-links a:hover,html[data-theme="dark"] .ap-cs .ap-tag:hover{background:var(--btn);border-color:var(--btn)}
+html[data-theme="dark"] .ap-cs .ap-type strong{color:var(--text)}
+html[data-theme="dark"] .ap-cs .ap-swatches i{box-shadow:0 0 0 1px #ffffff14}
+html[data-theme="dark"] .ap-cs :is(.c-yes,.c-live){background:#123a2b;color:#6fe0ae}
+html[data-theme="dark"] .ap-cs :is(.c-part,.c-review){background:#3a2c0f;color:#f5c46b}
+html[data-theme="dark"] .ap-cs .c-no{background:#3d1a19;color:#ff9b8f}
+html[data-theme="dark"] .ap-cs .c-na{background:#25233a;color:#a9a7c0}
+html[data-theme="dark"] .ap-cs .c-ok{background:#25235a;color:#b9b4ff}
+
+/* OPD Saathi: dark surfaces, but phones, wireframes and the desktop mock stay light */
+html[data-theme="dark"] .opd-cs{--ink:#eef4f2;--text:#a9bcb7;--bg:#0d1514;--line:#22312e;--paper:#121d1b;--soft:#15211f;--mint:#13241f;--purple:#1b1d33;--warm:#2a2116;color-scheme:dark}
+html[data-theme="dark"] .opd-cs :is(.oc-phone,.oc-desktop,.oc-wireframe,.oc-screen-dialog,.oc-story-dialog){--ink:#1c1c1c;--text:#465d60;--bg:#f6f9f8;--line:#dce6e3;--paper:#fff;--soft:#edf3f1;--mint:#e7f3ee;color-scheme:light}
+html[data-theme="dark"] .opd-cs ::selection{background:#1f6b57;color:#fff}
+html[data-theme="dark"] .opd-cs :is(.oc-white,.oc-interview-plan .oc-card,.oc-research-meta .oc-metric,.oc-insight-grid .oc-metric){background:#111b19}
+html[data-theme="dark"] .opd-cs .oc-mint{background:#0f1c19}
+html[data-theme="dark"] .opd-cs .oc-site-header{background:#0d1514ed;border-bottom-color:#22312e}
+html[data-theme="dark"] .opd-cs .oc-hero{background:linear-gradient(180deg,#0d1514 60%,#111b19 60%)}
+html[data-theme="dark"] .opd-cs .oc-heroart{background:#15302a}
+html[data-theme="dark"] .opd-cs .oc-floating{background:#16231f;border-color:#2a3b36;color:#cfe0da}
+html[data-theme="dark"] .opd-cs :is(.oc-metric,.oc-research-meta .oc-metric:nth-child(2),.oc-insight-grid .oc-metric:nth-child(n+2),.oc-symbol,.oc-story figcaption>span,.oc-branch h4,.oc-node,.oc-step b){background:#16241f;color:#cfe0da;border-color:#2a3b36}
+html[data-theme="dark"] .opd-cs :is(.oc-metric p,.oc-insight-grid .oc-metric p,.oc-legend b,.oc-note,.oc-links,.oc-hero-scope,.oc-meta small,td){color:#a9bcb7}
+html[data-theme="dark"] .opd-cs td:first-child{color:#e2ece9}
+html[data-theme="dark"] .opd-cs th{background:#16241f;color:#cfe0da}
+html[data-theme="dark"] .opd-cs .oc-finding{background:#13211d;color:#bcd3ca;border-left-color:#3c7a64}
+html[data-theme="dark"] .opd-cs .oc-research-note{background:#2a2312;border-color:#4a3d19;color:#ecd9a6}
+html[data-theme="dark"] .opd-cs .oc-survey .oc-top .oc-num{background:#16241f;border-color:#2a3b36}
+html[data-theme="dark"] .opd-cs :is(.oc-stem,.oc-branches:before,.oc-branch:before,.oc-node:before){background:#2f4a41}
+html[data-theme="dark"] .opd-cs .oc-btn.oc-secondary{border-color:#2f4a41;color:#cfe0da}
+html[data-theme="dark"] .opd-cs .oc-btn.oc-secondary:hover{background:#16241f}
+html[data-theme="dark"] .opd-cs .oc-foot{background:#0f1c19;border-top-color:#22312e}
+html[data-theme="dark"] .opd-cs :is(.oc-menu,.oc-navopen .oc-links){background:#111b19}
+html[data-theme="dark"] .opd-cs .oc-story img{background:#eef2ee}
+
+/* Theme toggle */
+.theme-toggle{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--text);background:0 0;border:1px solid var(--line);transition:background .3s,color .3s,border-color .3s;position:relative;overflow:hidden}
+.theme-toggle:hover{background:var(--tint);color:var(--accent)}
+.theme-toggle svg{position:absolute;transition:transform .5s var(--ease),opacity .3s}
+.theme-toggle .t-moon{transform:translateY(0) rotate(0)}
+.theme-toggle .t-sun{transform:translateY(130%) rotate(-90deg);opacity:0}
+html[data-theme="dark"] .theme-toggle .t-moon{transform:translateY(-130%) rotate(90deg);opacity:0}
+html[data-theme="dark"] .theme-toggle .t-sun{transform:translateY(0) rotate(0);opacity:1}
+html.theme-switching *,html.theme-switching *:before,html.theme-switching *:after{transition:background-color .35s ease,border-color .35s ease,color .35s ease!important}
+@media (max-width:680px){.theme-toggle{width:40px;height:40px}}
+
+/* OPD Saathi: cards and panels that use a fixed white background */
+html[data-theme="dark"] .opd-cs :is(.oc-card:not(.oc-feature),.oc-meta,.oc-story figure,.oc-story figcaption,.oc-process,.oc-tablewrap,.oc-ia,.oc-step,.oc-story-expand){background:#111b19;border-color:#22312e}
+html[data-theme="dark"] .opd-cs .oc-story figure img{background:#eef2ee}
+html[data-theme="dark"] .opd-cs .oc-story-expand:hover{background:#16241f}
+html[data-theme="dark"] .opd-cs .oc-survey svg text{fill:#a9bcb7}
+html[data-theme="dark"] .opd-cs .oc-survey svg text:first-of-type{fill:#eef4f2}
+html[data-theme="dark"] .opd-cs .oc-survey svg path[stroke="#edf0eb"]{stroke:#1f2e2a}
