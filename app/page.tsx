@@ -5,6 +5,7 @@ import { useState } from "react";
 import { Grid2x2, Layers, List, PenTool, Plus, Search, Sparkles } from "lucide-react";
 import { ContactButton, Footer, Header, MotionLayer, RevealHeading } from "@/components/SiteChrome";
 import Interface, { type InterfaceSlug } from "@/components/Interface";
+import AllayPayArt from "@/components/AllayPayArt";
 import SocialLinks from "@/components/SocialLinks";
 
 type Project = {
@@ -19,9 +20,9 @@ const PROJECTS: Project[] = [
   {
     slug: "allaypay",
     name: "AllayPay",
-    category: "B2B · Fintech · Enterprise",
+    category: "B2B portal + B2C website · Fintech",
     color: "#e1ddff",
-    short: "Bringing merchant onboarding, settlements and everyday operations into one clear B2B portal.",
+    short: "A partner portal for managing merchants, and a marketing website that explains payments to business owners.",
   },
   {
     slug: "foodieland",
@@ -127,23 +128,25 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <div className="hero-art" aria-label="Illustrative product design preview">
+            <div className="hero-art hero-art-portrait">
               <div className="hero-orbit" aria-hidden="true" />
               <span className="art-cross" aria-hidden="true">
                 <Plus strokeWidth={1} size={62} />
               </span>
-              <div className="hero-product">
-                <div className="product-window-bar">
-                  <span>
-                    <i />
-                    <i />
-                    <i />
-                  </span>
-                  <span>allaypay / enterprise experience</span>
-                  <Layers size={13} />
-                </div>
-                <Interface slug="allaypay" />
-              </div>
+              <figure className="hero-portrait">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/devender-portrait.webp"
+                  alt="Devender Singh, Senior UX/UI Designer"
+                  width={800}
+                  height={910}
+                  fetchPriority="high"
+                />
+                <figcaption className="hero-available">
+                  <i aria-hidden="true" />
+                  Open to UX/UI roles
+                </figcaption>
+              </figure>
               <div className="floating-note note-research">
                 <span>
                   <Search size={19} />
@@ -250,9 +253,12 @@ export default function Home() {
                 href={`/work/${p.slug}`}
                 data-cursor="VIEW"
               >
-                <div className="project-visual" style={{ ["--project-color" as string]: p.color }}>
+                <div
+                  className={`project-visual${p.slug === "allaypay" ? " has-art" : ""}`}
+                  style={{ ["--project-color" as string]: p.color }}
+                >
+                  {p.slug === "allaypay" ? <AllayPayArt /> : <Interface slug={p.slug} />}
                   <span className="card-label">{cardLabel(p.slug)}</span>
-                  <Interface slug={p.slug} />
                   <span className="card-open">
                     <Plus size={23} />
                   </span>
