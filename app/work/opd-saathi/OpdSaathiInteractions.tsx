@@ -6,16 +6,21 @@ import { useEffect } from "react";
    The markup lives in OpdSaathiContent.tsx; this only wires up behaviour. */
 
 const EXPLANATIONS: [string, string][] = [
-  ["Start with the next useful action.", "The home screen keeps booking and the active visit close together, so patients can begin or continue without searching through menus."],
-  ["Choose a hospital with confidence.", "A focused hospital list lets patients choose a facility before selecting the department and planning their arrival."],
-  ["Keep booking short and clear.", "Patient, department and arrival-window details appear in one place. The reason for visiting is optional and the arrival window is separated from the consultation time."],
-  ["Make the next step visible.", "A confirmed token keeps the visit reference and arrival details together, with a clear check-in action for the hospital."],
-  ["Offer an assisted path.", "QR check-in is supported by a visit-code alternative and a visible registration-desk option for people who need help."],
-  ["Explain the wait.", "The current token, patient token and estimated wait are presented together, with room guidance and a reminder that estimates can change."],
-  ["Keep the paper parchi familiar.", "Patients can save a photo for reference while bringing the original paper parchi to the hospital."],
-  ["Connect the steps of a visit.", "Registration, consultation, prescribed tests and pharmacy guidance sit in one journey, making progress easier to understand."],
-  ["Guide the next stop.", "Verified room and counter information helps patients find the lab or pharmacy when their paper parchi directs them there."],
-  ["Keep visit documents together.", "Prescription copies and previous visits have a dedicated place, with reports shown only when the hospital provides them."],
+  ["A calm first moment.", "The OPD Saathi mark and one line on what the app does, shown while the app loads."],
+  ["Language before anything else.", "Hindi is pre-selected and seven languages are one tap away, before the app asks the patient to type anything."],
+  ["One field to start.", "Only a mobile number, with +91 fixed and the platform number pad opened automatically. No password to remember."],
+  ["Let the phone fill the code.", "Six boxes with one-time-code autofill from SMS on both iOS and Android, and a visible resend timer."],
+  ["Start with the next useful action.", "Today’s token and the live queue sit at the top. Booking, visits, records and nearby hospitals are one tap away."],
+  ["Hospital, department and date together.", "The chosen hospital stays visible with distance and OPD hours, departments are large chips and dates are a single row."],
+  ["Book for family too.", "Patients can book for themselves or a family member, add an optional reason and ask for wheelchair or counter help."],
+  ["Check before you commit.", "Every choice is shown with an Edit link, together with the OPD fee and the ID to bring."],
+  ["Make the token unmissable.", "A large token number with the reach-by time and expected wait, plus Track live queue and Share with family."],
+  ["Explain the wait.", "Now serving, people ahead and the estimated time sit together, with an alert when three people are left."],
+  ["Check in without another line.", "A QR code for the counter, a fallback for patients without a phone, and where to go next."],
+  ["Impossible to miss.", "A full-screen alert with the room and doctor, and a Need 5 more minutes option for patients who stepped away."],
+  ["Keep the paper parchi familiar.", "A photo of the prescription, read back in simple Hindi, followed by the next stops: lab, medicines and follow-up."],
+  ["Visit documents in one place.", "Prescriptions and reports in one list, searchable and filtered by type."],
+  ["Family, language and privacy.", "Family members, language, notifications, saved hospitals and privacy settings, with log out kept apart."],
 ];
 
 const MODAL_CLASS = "oc-modal-open";
@@ -29,6 +34,18 @@ export default function OpdSaathiInteractions() {
       fn: (e: HTMLElementEventMap[K]) => void,
     ) => el?.addEventListener(type, fn as EventListener, { signal: ac.signal });
 
+    /* ---------- iOS / Android platform toggle ---------- */
+    document.querySelectorAll<HTMLElement>("[data-set-platform]").forEach((btn) =>
+      on(btn, "click", () => {
+        const section = btn.closest<HTMLElement>("section");
+        if (!section) return;
+        section.dataset.platform = btn.dataset.setPlatform;
+        section.querySelectorAll<HTMLElement>("[data-set-platform]").forEach((b) =>
+          b.setAttribute("aria-pressed", String(b === btn)),
+        );
+      }),
+    );
+
     /* ---------- Screen walkthrough dialog ---------- */
     const dialog = document.getElementById("screen-dialog") as HTMLDialogElement | null;
     if (dialog) {
@@ -39,8 +56,9 @@ export default function OpdSaathiInteractions() {
       const dialogTitle = dialog.querySelector<HTMLElement>(".oc-dialog-title");
       const next = dialog.querySelector<HTMLButtonElement>("[data-next]")!;
       const previous = dialog.querySelector<HTMLButtonElement>("[data-previous]")!;
-      const tiles = [...document.querySelectorAll<HTMLElement>("#screens .oc-screens > .oc-tile")];
-      const last = tiles.length - 1;
+      const tilesFor = (w: boolean) => [...document.querySelectorAll<HTMLElement>(`#${w ? "wireframes" : "screens"} .oc-screens > .oc-tile`)];
+      let tiles = tilesFor(false);
+      let last = tiles.length - 1;
       let current = 0;
       let wire = false;
       let returnFocus: HTMLElement | null = null;
@@ -59,6 +77,10 @@ export default function OpdSaathiInteractions() {
       };
       const open = (index: number, mode: boolean, trigger: HTMLElement | null) => {
         wire = mode;
+        tiles = tilesFor(wire);
+        last = tiles.length - 1;
+        const src = document.getElementById(wire ? "wireframes" : "screens");
+        dialog.dataset.platform = src?.dataset.platform ?? "ios";
         returnFocus = trigger ?? (document.activeElement as HTMLElement | null);
         render(index);
         if (!dialog.open) {
