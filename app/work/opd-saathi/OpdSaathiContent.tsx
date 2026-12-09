@@ -2022,91 +2022,24 @@ export default function OpdSaathiContent() {
               part of the visit.
             </h2>
             <p>
-              Five primary destinations keep the interface focused, while the active visit brings the patient’s next task into view.
+              Eight sections cover the full journey, from the first login to the pharmacy counter. Step-by-step flows keep booking, the visit day and the steps after consultation in the order patients live them.
             </p>
           </div>
-          <div className="oc-ia">
-            <div className="oc-tree">
-              <div className="oc-root">
-                OPD Saathi
-              </div>
-              <div className="oc-stem" />
-              <div className="oc-branches">
-                <div className="oc-branch">
-                  <h4>
-                    Home
-                  </h4>
-                  <div className="oc-node">
-                    Find hospital
-                  </div>
-                  <div className="oc-node">
-                    Book OPD token
-                  </div>
-                  <div className="oc-node">
-                    Your upcoming visit
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    My visits
-                  </h4>
-                  <div className="oc-node">
-                    Appointments
-                  </div>
-                  <div className="oc-node">
-                    Digital token
-                  </div>
-                  <div className="oc-node">
-                    Check-in
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Queue
-                  </h4>
-                  <div className="oc-node">
-                    Now serving
-                  </div>
-                  <div className="oc-node">
-                    Estimated wait
-                  </div>
-                  <div className="oc-node">
-                    Room guidance
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Records
-                  </h4>
-                  <div className="oc-node">
-                    Smart parchi
-                  </div>
-                  <div className="oc-node">
-                    Visit history
-                  </div>
-                  <div className="oc-node">
-                    Reports if available
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Profile
-                  </h4>
-                  <div className="oc-node">
-                    Family members
-                  </div>
-                  <div className="oc-node">
-                    Language / access
-                  </div>
-                  <div className="oc-node">
-                    Help & support
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure className="oc-ia-full">
+            <a href="/work/opd-saathi/opd-saathi-ia.svg" target="_blank" rel="noreferrer" aria-label="Open the full information architecture diagram in a new tab">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/work/opd-saathi/opd-saathi-ia.svg"
+                width={1670}
+                height={992}
+                loading="lazy"
+                alt="OPD Saathi information architecture. Eight sections: Onboarding and login (splash, language, onboarding, mobile number, OTP, patient profile, optional ABHA link, permissions); Home (upcoming visit, book token, nearby hospitals, notifications); Book OPD token (find hospital, hospital details, department, who is visiting, new or follow-up, date and slot, review, digital token with QR); My visits (upcoming, past, cancelled, reschedule, cancel, directions); Visit day and queue (reminder, when to leave, QR check-in, collect paper parchi, live queue, room guidance, turn alert, consultation); After consultation (what is next, scan parchi, smart parchi, lab token, pharmacy token, summary, feedback); Records (history, parchi viewer, lab reports, share); Profile (family, language and accessibility, notifications, help, privacy, log out). Edge cases include OTP not received, no slots, symptom helper, check-in failed, missed turn, no smartphone and blurry scan."
+              />
+            </a>
+            <figcaption>38 screens across 8 sections. Dashed boxes are optional screens and edge cases. Tap to open full size.</figcaption>
+          </figure>
           <p className="oc-note">
-            Supporting flows: onboarding, login and verification, appointment changes, accessibility, family profiles, notifications and failed check-in recovery.
+            Edge cases are designed, not left for later: OTP not received, no slots, not knowing the department, failed check-in, a missed turn, patients without a smartphone and a blurry parchi scan.
           </p>
         </div>
       </section>

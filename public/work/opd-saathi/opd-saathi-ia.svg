@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1670 992" width="1670" height="992" font-family="Inter, Arial, sans-serif">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#1d1d1f"/></marker></defs>
+<rect width="1670" height="992" fill="#fff"/>
+<text x="835.0" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#1d1d1f">OPD Saathi app</text>
+<g transform="translate(813.0,44)"><rect width="44" height="44" rx="10" fill="#2BB5A0"/><path d="M22 10v24M10 22h24" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+<line x1="835.0" y1="88" x2="835.0" y2="118" stroke="#1d1d1f" stroke-width="1.6"/>
+<line x1="128.0" y1="118" x2="1542.0" y2="118" stroke="#1d1d1f" stroke-width="1.6"/>
+<line x1="128.0" y1="118" x2="128.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="40" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="128.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Onboarding &amp; Login</text>
+<line x1="50" y1="196" x2="50" y2="711.0" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="70" y="240" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Splash</text>
+<line x1="50" y1="263.0" x2="68" y2="263.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="304" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Choose language</text>
+<line x1="50" y1="327.0" x2="68" y2="327.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="368" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Onboarding slides</text>
+<line x1="50" y1="391.0" x2="68" y2="391.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="432" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Mobile number</text>
+<line x1="50" y1="455.0" x2="68" y2="455.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="496" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">OTP verify</text>
+<line x1="50" y1="519.0" x2="68" y2="519.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="560" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="580.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Create patient</text>
+<text x="143.0" y="596.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">profile</text>
+<line x1="50" y1="583.0" x2="68" y2="583.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="624" width="146" height="46" rx="3" fill="#2E3A87" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="143.0" y="652.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Link ABHA (optional)</text>
+<line x1="50" y1="647.0" x2="68" y2="647.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="70" y="688" width="146" height="46" rx="3" fill="#2E3A87"/>
+<text x="143.0" y="716.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Permissions</text>
+<line x1="50" y1="711.0" x2="68" y2="711.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="128.0" y="768" text-anchor="middle" font-size="12" font-weight="600" fill="#B5462B">Edge cases</text>
+<rect x="52" y="778" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="128.0" y="802.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">OTP not received</text>
+<rect x="52" y="826" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="128.0" y="850.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">Edit number</text>
+<line x1="330.0" y1="118" x2="330.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="242" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="330.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Home</text>
+<line x1="252" y1="196" x2="252" y2="519.0" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="272" y="240" width="146" height="46" rx="3" fill="#7A3FD1"/>
+<text x="345.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Upcoming visit card</text>
+<line x1="252" y1="263.0" x2="270" y2="263.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="272" y="304" width="146" height="46" rx="3" fill="#7A3FD1"/>
+<text x="345.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Book token shortcut</text>
+<line x1="252" y1="327.0" x2="270" y2="327.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="272" y="368" width="146" height="46" rx="3" fill="#7A3FD1"/>
+<text x="345.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Nearby hospitals</text>
+<line x1="252" y1="391.0" x2="270" y2="391.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="272" y="432" width="146" height="46" rx="3" fill="#7A3FD1"/>
+<text x="345.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Notifications</text>
+<line x1="252" y1="455.0" x2="270" y2="455.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="272" y="496" width="146" height="46" rx="3" fill="#7A3FD1" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="345.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Announcements</text>
+<line x1="252" y1="519.0" x2="270" y2="519.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="532.0" y1="118" x2="532.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="444" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="532.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Book OPD Token</text>
+<line x1="532.0" y1="196" x2="532.0" y2="238" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="240" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Find hospital</text>
+<line x1="532.0" y1="286" x2="532.0" y2="302" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="304" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Hospital details</text>
+<line x1="532.0" y1="350" x2="532.0" y2="366" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="368" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Choose department</text>
+<line x1="532.0" y1="414" x2="532.0" y2="430" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="432" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Who is visiting?</text>
+<line x1="532.0" y1="478" x2="532.0" y2="494" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="496" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">New / follow-up</text>
+<line x1="532.0" y1="542" x2="532.0" y2="558" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="560" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="588.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Date &amp; time slot</text>
+<line x1="532.0" y1="606" x2="532.0" y2="622" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="624" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="652.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Review &amp; confirm</text>
+<line x1="532.0" y1="670" x2="532.0" y2="686" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="456" y="688" width="152" height="46" rx="3" fill="#7DA83F"/>
+<text x="532.0" y="716.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Digital token + QR</text>
+<text x="532.0" y="768" text-anchor="middle" font-size="12" font-weight="600" fill="#B5462B">Edge cases</text>
+<rect x="456" y="778" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="532.0" y="802.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">No slots → next date</text>
+<rect x="456" y="826" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="532.0" y="850.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">Symptom helper</text>
+<line x1="734.0" y1="118" x2="734.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="646" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="734.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">My Visits</text>
+<line x1="656" y1="196" x2="656" y2="583.0" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="676" y="240" width="146" height="46" rx="3" fill="#E0524A"/>
+<text x="749.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Upcoming</text>
+<line x1="656" y1="263.0" x2="674" y2="263.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="676" y="304" width="146" height="46" rx="3" fill="#E0524A"/>
+<text x="749.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Past visits</text>
+<line x1="656" y1="327.0" x2="674" y2="327.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="676" y="368" width="146" height="46" rx="3" fill="#E0524A"/>
+<text x="749.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Cancelled</text>
+<line x1="656" y1="391.0" x2="674" y2="391.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="676" y="432" width="146" height="46" rx="3" fill="#E0524A" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="749.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Reschedule</text>
+<line x1="656" y1="455.0" x2="674" y2="455.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="676" y="496" width="146" height="46" rx="3" fill="#E0524A" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="749.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Cancel visit</text>
+<line x1="656" y1="519.0" x2="674" y2="519.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="676" y="560" width="146" height="46" rx="3" fill="#E0524A" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="749.0" y="588.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Directions</text>
+<line x1="656" y1="583.0" x2="674" y2="583.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="936.0" y1="118" x2="936.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="848" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="936.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Visit Day &amp; Queue</text>
+<line x1="936.0" y1="196" x2="936.0" y2="238" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="240" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Reminder</text>
+<line x1="936.0" y1="286" x2="936.0" y2="302" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="304" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">When to leave</text>
+<line x1="936.0" y1="350" x2="936.0" y2="366" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="368" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">QR check-in</text>
+<line x1="936.0" y1="414" x2="936.0" y2="430" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="432" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Collect paper parchi</text>
+<line x1="936.0" y1="478" x2="936.0" y2="494" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="496" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Live queue</text>
+<line x1="936.0" y1="542" x2="936.0" y2="558" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="560" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="588.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Room guidance</text>
+<line x1="936.0" y1="606" x2="936.0" y2="622" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="624" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="652.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Your turn is next</text>
+<line x1="936.0" y1="670" x2="936.0" y2="686" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="860" y="688" width="152" height="46" rx="3" fill="#E39B2E"/>
+<text x="936.0" y="716.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">In consultation</text>
+<text x="936.0" y="768" text-anchor="middle" font-size="12" font-weight="600" fill="#B5462B">Edge cases</text>
+<rect x="860" y="778" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="936.0" y="802.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">Check-in failed</text>
+<rect x="860" y="826" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="936.0" y="850.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">Missed turn → recall</text>
+<rect x="860" y="874" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="936.0" y="898.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">No smartphone → SMS</text>
+<line x1="1138.0" y1="118" x2="1138.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="1050" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="1138.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">After Consultation</text>
+<line x1="1138.0" y1="196" x2="1138.0" y2="238" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="240" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">What's next?</text>
+<line x1="1138.0" y1="286" x2="1138.0" y2="302" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="304" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Scan paper parchi</text>
+<line x1="1138.0" y1="350" x2="1138.0" y2="366" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="368" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Smart parchi</text>
+<line x1="1138.0" y1="414" x2="1138.0" y2="430" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="432" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Lab test token</text>
+<line x1="1138.0" y1="478" x2="1138.0" y2="494" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="496" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Pharmacy token</text>
+<line x1="1138.0" y1="542" x2="1138.0" y2="558" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="560" width="152" height="46" rx="3" fill="#1F8A7A"/>
+<text x="1138.0" y="588.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Visit summary</text>
+<line x1="1138.0" y1="606" x2="1138.0" y2="622" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1062" y="624" width="152" height="46" rx="3" fill="#1F8A7A" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="1138.0" y="652.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Feedback</text>
+<text x="1138.0" y="704" text-anchor="middle" font-size="12" font-weight="600" fill="#B5462B">Edge cases</text>
+<rect x="1062" y="714" width="152" height="38" rx="3" fill="#FDEDE8" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="1138.0" y="738.0" text-anchor="middle" font-size="12" font-weight="500" fill="#7A2E1B">Blurry scan → retake</text>
+<line x1="1340.0" y1="118" x2="1340.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="1252" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="1340.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Records</text>
+<line x1="1262" y1="196" x2="1262" y2="455.0" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="1282" y="240" width="146" height="46" rx="3" fill="#D2336E"/>
+<text x="1355.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Visit history</text>
+<line x1="1262" y1="263.0" x2="1280" y2="263.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1282" y="304" width="146" height="46" rx="3" fill="#D2336E"/>
+<text x="1355.0" y="332.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Parchi viewer</text>
+<line x1="1262" y1="327.0" x2="1280" y2="327.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1282" y="368" width="146" height="46" rx="3" fill="#D2336E"/>
+<text x="1355.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Lab reports</text>
+<line x1="1262" y1="391.0" x2="1280" y2="391.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1282" y="432" width="146" height="46" rx="3" fill="#D2336E" stroke-dasharray="5 4" stroke="#1d1d1f" stroke-width="1.4"/>
+<text x="1355.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Download / share</text>
+<line x1="1262" y1="455.0" x2="1280" y2="455.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="1542.0" y1="118" x2="1542.0" y2="150" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="1454" y="150" width="176" height="46" rx="3" fill="#3FC1D9"/>
+<text x="1542.0" y="178.0" text-anchor="middle" font-size="15" font-weight="500" fill="#fff">Profile</text>
+<line x1="1464" y1="196" x2="1464" y2="583.0" stroke="#1d1d1f" stroke-width="1.6"/>
+<rect x="1484" y="240" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="268.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Family members</text>
+<line x1="1464" y1="263.0" x2="1482" y2="263.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1484" y="304" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="324.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Language &amp;</text>
+<text x="1557.0" y="340.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">accessibility</text>
+<line x1="1464" y1="327.0" x2="1482" y2="327.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1484" y="368" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="396.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Notification settings</text>
+<line x1="1464" y1="391.0" x2="1482" y2="391.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1484" y="432" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="460.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Help &amp; support</text>
+<line x1="1464" y1="455.0" x2="1482" y2="455.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1484" y="496" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="524.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Privacy &amp; data</text>
+<line x1="1464" y1="519.0" x2="1482" y2="519.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="1484" y="560" width="146" height="46" rx="3" fill="#4A2A6B"/>
+<text x="1557.0" y="588.0" text-anchor="middle" font-size="14" font-weight="500" fill="#fff">Log out</text>
+<line x1="1464" y1="583.0" x2="1482" y2="583.0" stroke="#1d1d1f" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="40" y="958" width="18" height="18" rx="3" fill="#3FC1D9"/><text x="66" y="972" font-size="13" fill="#1d1d1f">Main section</text>
+<rect x="190" y="958" width="18" height="18" rx="3" fill="#7DA83F"/><text x="216" y="972" font-size="13" fill="#1d1d1f">Screen (↓ = step-by-step flow)</text>
+<rect x="440" y="958" width="18" height="18" rx="3" fill="#bbb" stroke="#1d1d1f" stroke-dasharray="4 3"/><text x="466" y="972" font-size="13" fill="#1d1d1f">Optional screen</text>
+<rect x="610" y="958" width="18" height="18" rx="3" fill="#FDEDE8" stroke="#1d1d1f" stroke-dasharray="4 3"/><text x="636" y="972" font-size="13" fill="#1d1d1f">Edge case</text>
+</svg>

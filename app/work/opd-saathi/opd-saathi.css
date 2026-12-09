@@ -28,3 +28,11 @@ body.oc-modal-open{overflow:hidden}
 /* "What already exists" section */
 .opd-cs #landscape .oc-card.oc-feature .oc-quote{font-size:clamp(26px,2.3vw,34px)}
 .opd-cs #landscape .oc-card .oc-num{display:block;margin-bottom:10px}
+
+/* Full IA diagram (image). Scrolls sideways on small screens so labels stay readable. */
+.opd-cs .oc-ia-full{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;overflow-x:auto;scrollbar-width:thin}
+.opd-cs .oc-ia-full a{display:block;min-width:900px;cursor:zoom-in}
+.opd-cs .oc-ia-full img{display:block;width:100%;height:auto}
+.opd-cs .oc-ia-full figcaption{position:sticky;left:0;margin-top:14px;font-size:13px;color:#56665d}
+@media (max-width:680px){.opd-cs .oc-ia-full{padding:14px;border-radius:12px}}
+html[data-theme="dark"] .opd-cs .oc-ia-full{background:#fff;border-color:#22312e}
