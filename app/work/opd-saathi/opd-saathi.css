@@ -28,3 +28,22 @@ body.oc-modal-open{overflow:hidden}
 /* "What already exists" section */
 .opd-cs #landscape .oc-card.oc-feature .oc-quote{font-size:clamp(26px,2.3vw,34px)}
 .opd-cs #landscape .oc-card .oc-num{display:block;margin-bottom:10px}
+
+/* Full IA diagram (image). Scrolls sideways on small screens so labels stay readable. */
+.opd-cs .oc-ia-full{margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;overflow-x:auto;scrollbar-width:thin}
+.opd-cs .oc-ia-full a{display:block;min-width:900px;cursor:zoom-in}
+.opd-cs .oc-ia-full img{display:block;width:100%;height:auto}
+.opd-cs .oc-ia-full figcaption{position:sticky;left:0;margin-top:14px;font-size:13px;color:#56665d}
+@media (max-width:680px){.opd-cs .oc-ia-full{padding:14px;border-radius:12px}}
+html[data-theme="dark"] .opd-cs .oc-ia-full{background:#fff;border-color:#22312e}
+
+.opd-cs .oc-native-fig{margin:0 0 28px;background:#f6f9f8;border:1px solid var(--line);border-radius:16px;padding:20px;overflow-x:auto;scrollbar-width:thin}
+.opd-cs .oc-native-fig a{display:block;min-width:760px;cursor:zoom-in}
+.opd-cs .oc-native-fig img{display:block;width:100%;height:auto;border-radius:10px}
+.opd-cs .oc-native-fig figcaption{position:sticky;left:0;margin-top:14px;font-size:13px;color:#56665d}
+.opd-cs .oc-native-specs{margin:0 0 28px}
+.opd-cs .oc-native-specs h3{margin-top:10px}
+.opd-cs .oc-native-specs ul{margin:16px 0 0;padding-left:18px;color:var(--text);font-size:15px;line-height:1.8}
+@media (max-width:820px){.opd-cs .oc-native-specs.oc-two{grid-template-columns:1fr}}
+@media (max-width:680px){.opd-cs .oc-native-fig{padding:12px;border-radius:12px}}
+html[data-theme="dark"] .opd-cs .oc-native-fig{background:#f6f9f8;border-color:#22312e}

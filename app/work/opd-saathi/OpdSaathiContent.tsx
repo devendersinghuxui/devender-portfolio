@@ -2022,91 +2022,24 @@ export default function OpdSaathiContent() {
               part of the visit.
             </h2>
             <p>
-              Five primary destinations keep the interface focused, while the active visit brings the patient’s next task into view.
+              Eight sections cover the full journey, from the first login to the pharmacy counter. Step-by-step flows keep booking, the visit day and the steps after consultation in the order patients live them.
             </p>
           </div>
-          <div className="oc-ia">
-            <div className="oc-tree">
-              <div className="oc-root">
-                OPD Saathi
-              </div>
-              <div className="oc-stem" />
-              <div className="oc-branches">
-                <div className="oc-branch">
-                  <h4>
-                    Home
-                  </h4>
-                  <div className="oc-node">
-                    Find hospital
-                  </div>
-                  <div className="oc-node">
-                    Book OPD token
-                  </div>
-                  <div className="oc-node">
-                    Your upcoming visit
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    My visits
-                  </h4>
-                  <div className="oc-node">
-                    Appointments
-                  </div>
-                  <div className="oc-node">
-                    Digital token
-                  </div>
-                  <div className="oc-node">
-                    Check-in
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Queue
-                  </h4>
-                  <div className="oc-node">
-                    Now serving
-                  </div>
-                  <div className="oc-node">
-                    Estimated wait
-                  </div>
-                  <div className="oc-node">
-                    Room guidance
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Records
-                  </h4>
-                  <div className="oc-node">
-                    Smart parchi
-                  </div>
-                  <div className="oc-node">
-                    Visit history
-                  </div>
-                  <div className="oc-node">
-                    Reports if available
-                  </div>
-                </div>
-                <div className="oc-branch">
-                  <h4>
-                    Profile
-                  </h4>
-                  <div className="oc-node">
-                    Family members
-                  </div>
-                  <div className="oc-node">
-                    Language / access
-                  </div>
-                  <div className="oc-node">
-                    Help & support
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure className="oc-ia-full">
+            <a href="/work/opd-saathi/opd-saathi-ia.svg" target="_blank" rel="noreferrer" aria-label="Open the full information architecture diagram in a new tab">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/work/opd-saathi/opd-saathi-ia.svg"
+                width={1670}
+                height={992}
+                loading="lazy"
+                alt="OPD Saathi information architecture. Eight sections: Onboarding and login (splash, language, onboarding, mobile number, OTP, patient profile, optional ABHA link, permissions); Home (upcoming visit, book token, nearby hospitals, notifications); Book OPD token (find hospital, hospital details, department, who is visiting, new or follow-up, date and slot, review, digital token with QR); My visits (upcoming, past, cancelled, reschedule, cancel, directions); Visit day and queue (reminder, when to leave, QR check-in, collect paper parchi, live queue, room guidance, turn alert, consultation); After consultation (what is next, scan parchi, smart parchi, lab token, pharmacy token, summary, feedback); Records (history, parchi viewer, lab reports, share); Profile (family, language and accessibility, notifications, help, privacy, log out). Edge cases include OTP not received, no slots, symptom helper, check-in failed, missed turn, no smartphone and blurry scan."
+              />
+            </a>
+            <figcaption>38 screens across 8 sections. Dashed boxes are optional screens and edge cases. Tap to open full size.</figcaption>
+          </figure>
           <p className="oc-note">
-            Supporting flows: onboarding, login and verification, appointment changes, accessibility, family profiles, notifications and failed check-in recovery.
+            Edge cases are designed, not left for later: OTP not received, no slots, not knowing the department, failed check-in, a missed turn, patients without a smartphone and a blurry parchi scan.
           </p>
         </div>
       </section>
@@ -4096,10 +4029,76 @@ export default function OpdSaathiContent() {
           </p>
         </div>
       </section>
-      <section className="oc-white" id="staff">
+      <section className="oc-white" id="native">
         <div className="oc-wrap">
           <div className="oc-eyebrow">
-            17 / The hospital desk
+            17 / Native app design
+          </div>
+          <div className="oc-head">
+            <h2>
+              Built to the platform.
+              <br />
+              iOS and Android.
+            </h2>
+            <p>
+              OPD Saathi is planned as a real app, so every screen was drawn twice: once to Apple&apos;s Human Interface Guidelines and once to Material Design 3. Same journey, native patterns on each phone.
+            </p>
+          </div>
+          <figure className="oc-native-fig">
+            <a href="/work/opd-saathi/opd-logo-board.webp" target="_blank" rel="noopener noreferrer">
+              <img src="/work/opd-saathi/opd-logo-board.webp" alt="OPD Saathi logo board: an app icon of two companion figures on teal, the horizontal OPD Saathi lockup, small icon sizes and the five brand colours." width={2100} height={840} loading="lazy" decoding="async" />
+            </a>
+            <figcaption>The mark: two figures side by side, the patient and the saathi who walks them through the OPD. Flat shapes, so it holds up in the iOS rounded square and the Android adaptive-icon circle.</figcaption>
+          </figure>
+          <div className="oc-grid oc-two oc-native-specs">
+            <div className="oc-card">
+              <span className="oc-num">iOS · Human Interface Guidelines</span>
+              <h3>iPhone 16 · 393 × 852 pt</h3>
+              <ul>
+                <li>Status bar 54 pt, nav bar 44 pt, large titles at 34 pt</li>
+                <li>Tab bar 49 pt plus the 34 pt home indicator</li>
+                <li>16 pt margins, every tap target at least 44 pt</li>
+                <li>Back chevron, segmented control, iOS switches and the system number pad with one-time-code autofill</li>
+              </ul>
+            </div>
+            <div className="oc-card">
+              <span className="oc-num">Android · Material Design 3</span>
+              <h3>Pixel · 412 × 917 dp</h3>
+              <ul>
+                <li>Status bar 24 dp, top app bar 64 dp, navigation bar 80 dp with an active pill</li>
+                <li>16 dp margins on an 8 dp grid, tap targets at least 48 dp</li>
+                <li>Outlined 56 dp text fields, 40 dp pill buttons, filter chips</li>
+                <li>Arrow back, M3 switches and the Gboard number pad with an SMS code chip</li>
+              </ul>
+            </div>
+          </div>
+          <figure className="oc-native-fig">
+            <a href="/work/opd-saathi/opd-hifi-ios.webp" target="_blank" rel="noopener noreferrer">
+              <img src="/work/opd-saathi/opd-hifi-ios.webp" alt="Five high-fidelity iOS screens: Home with today's token, Book token step 1, Token confirmed with token A-27, Live queue and the full-screen Your turn alert." width={1822} height={778} loading="lazy" decoding="async" />
+            </a>
+            <figcaption>iOS: Home, Book token, Token confirmed, Live queue and the Your turn alert.</figcaption>
+          </figure>
+          <figure className="oc-native-fig">
+            <a href="/work/opd-saathi/opd-hifi-android.webp" target="_blank" rel="noopener noreferrer">
+              <img src="/work/opd-saathi/opd-hifi-android.webp" alt="The same five screens designed for Android with Material 3 components: top app bars, a navigation bar with an active indicator, outlined fields and pill buttons." width={1898} height={830} loading="lazy" decoding="async" />
+            </a>
+            <figcaption>Android: the same five steps with Material 3 components.</figcaption>
+          </figure>
+          <figure className="oc-native-fig">
+            <a href="/work/opd-saathi/opd-lofi-hifi-otp.webp" target="_blank" rel="noopener noreferrer">
+              <img src="/work/opd-saathi/opd-lofi-hifi-otp.webp" alt="The OTP screen four times: iOS low fidelity, iOS high fidelity, Android low fidelity and Android high fidelity, each with its platform number pad." width={1500} height={830} loading="lazy" decoding="async" />
+            </a>
+            <figcaption>From low to high fidelity: the OTP screen on iOS and Android, each with its own number pad and code autofill.</figcaption>
+          </figure>
+          <p className="oc-note">
+            All 30 screens (15 per platform) were first drawn in low fidelity, then taken to high fidelity in Figma, with a clickable prototype for each platform.
+          </p>
+        </div>
+      </section>
+      <section id="staff">
+        <div className="oc-wrap">
+          <div className="oc-eyebrow">
+            18 / The hospital desk
           </div>
           <div className="oc-head">
             <h2>
@@ -4244,10 +4243,10 @@ export default function OpdSaathiContent() {
           </p>
         </div>
       </section>
-      <section id="validation">
+      <section className="oc-white" id="validation">
         <div className="oc-wrap">
           <div className="oc-eyebrow">
-            18 / What comes next
+            19 / What comes next
           </div>
           <div className="oc-head">
             <h2>
