@@ -2122,10 +2122,10 @@ export default function OpdSaathiContent() {
           </p>
         </div>
       </section>
-      <section id="wireframes">
+      <section id="wireframes" data-platform="ios">
         <div className="oc-wrap">
           <div className="oc-eyebrow">
-            14 / Medium-fidelity wireframes
+            14 / Low-fidelity wireframes
           </div>
           <div className="oc-head">
             <h2>
@@ -2134,892 +2134,304 @@ export default function OpdSaathiContent() {
               right first.
             </h2>
             <p>
-              Ten core screens establish the hierarchy of tasks, information and actions before the visual layer is applied.
+              All 15 screens were drawn in grey first, once for iPhone 16 (393 × 852 pt) and once for Pixel (412 × 917 dp), to settle hierarchy, spacing and native patterns before colour.
             </p>
+          </div>
+          <div className="oc-platform-toggle" role="group" aria-label="Show screens for">
+            <button type="button" data-set-platform="ios" aria-pressed="true">
+              iOS · iPhone 16
+            </button>
+            <button type="button" data-set-platform="android" aria-pressed="false">
+              Android · Pixel
+            </button>
           </div>
           <div className="oc-wireframe">
             <div className="oc-screens">
-              <article className="oc-tile" data-screen="0">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro oc-green">
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M12 5v14M5 12h14" />
-                      </svg>
-                      {" OPD Saathi"}
-                    </div>
-                    <h3>
-                      Hello,
-                      <br />
-                      Rahul.
-                    </h3>
-                    <p>
-                      Let’s plan your OPD visit.
-                    </p>
-                    <div className="oc-token">
-                      <strong>
-                        Book OPD token
-                      </strong>
-                      <br />
-                      <small>
-                        Choose a hospital and department
-                      </small>
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        Your upcoming visit
-                      </b>
-                      <small>
-                        General Medicine · Token 24
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Choose a hospital
-                      </b>
-                      <small>
-                        Explore departments
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Your visit documents
-                      </b>
-                      <small>
-                        Visit history
-                      </small>
-                    </div>
-                  </div>
-                  <div className="oc-bottom">
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                        </svg>
-                      </b>
-                      Home
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <rect x="4" y="5" width="16" height="16" rx="3" />
-                          <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                        </svg>
-                      </b>
-                      Visits
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="12" r="9" />
-                          <path d="M12 7v5l3 2" />
-                        </svg>
-                      </b>
-                      Queue
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                          <path d="M14 3v6h6M8 13h8M8 17h6" />
-                        </svg>
-                      </b>
-                      Records
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="8" r="4" />
-                          <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                        </svg>
-                      </b>
-                      Profile
-                    </span>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 01
-                </small>
-                <h4>
-                  Home
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="0" aria-label="Inspect Home screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="1">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Choose a hospital
-                    </h3>
-                    <div className="oc-field">
-                      Search hospital or district
-                    </div>
-                    <div className="oc-chips">
-                      <span className="oc-selected">
-                        Nearby
-                      </span>
-                      <span>
-                        All hospitals
-                      </span>
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        District Hospital, Solan
-                      </b>
-                      <small>
-                        Sample hospital · General OPD
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Regional Hospital
-                      </b>
-                      <small>
-                        General OPD
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Government Medical College
-                      </b>
-                      <small>
-                        Specialty departments
-                      </small>
-                    </div>
-                    <button className="oc-primary" data-demo="">
-                      Choose hospital
-                    </button>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 02
-                </small>
-                <h4>
-                  Find hospital
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="1" aria-label="Inspect Find hospital screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="2">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Book OPD token
-                    </h3>
-                    <div className="oc-label">
-                      Patient
-                    </div>
-                    <div className="oc-field">
-                      Rahul Sharma · Self
-                    </div>
-                    <div className="oc-label">
-                      Department
-                    </div>
-                    <div className="oc-field">
-                      General Medicine
-                    </div>
-                    <div className="oc-label">
-                      Reason for visit (optional)
-                    </div>
-                    <div className="oc-field">
-                      What brings you in today?
-                    </div>
-                    <div className="oc-label">
-                      Preferred arrival window
-                    </div>
-                    <div className="oc-chips">
-                      <span className="oc-selected">
-                        07 Dec
-                      </span>
-                      <span>
-                        08 Dec
-                      </span>
-                    </div>
-                    <div className="oc-chips">
-                      <span className="oc-selected">
-                        10–11 AM
-                      </span>
-                      <span>
-                        11–12 PM
-                      </span>
-                    </div>
-                    <p>
-                      Your arrival window is not a consultation time.
-                    </p>
-                    <button className="oc-primary" data-demo="">
-                      Reserve my token
-                    </button>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 03
-                </small>
-                <h4>
-                  Book OPD token
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="2" aria-label="Inspect Book OPD token screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="3">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Your visit is planned
-                    </h3>
-                    <div className="oc-token">
-                      <small>
-                        VISIT BOOKED
-                      </small>
-                      <b>
-                        24
-                      </b>
-                      <small>
-                        General Medicine
-                      </small>
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        07 Dec · 10–11 AM
-                      </b>
-                      <small>
-                        District Hospital, Solan
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Visit reference
-                      </b>
-                      <small>
-                        OPD-0024
-                      </small>
-                    </div>
-                    <button className="oc-primary" data-demo="">
-                      Check in at the hospital
-                    </button>
-                    <p>
-                      Check in on arrival. Consultation time may vary.
-                    </p>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 04
-                </small>
-                <h4>
-                  Digital token
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="3" aria-label="Inspect Digital token screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="4">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Check in at the hospital
-                    </h3>
-                    <p>
-                      Scan the QR code at the registration desk.
-                    </p>
-                    <div className="oc-artbox" style={{ height: "145px", background: "#173e36", color: "white" }}>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3M3 12h18" />
-                      </svg>
-                    </div>
-                    <p>
-                      Keep the hospital’s code inside the frame.
-                    </p>
-                    <button className="oc-primary" data-demo="">
-                      Use my visit code
-                    </button>
-                    <div className="oc-mcard">
-                      <b>
-                        Need a hand?
-                      </b>
-                      <small>
-                        Ask at the registration desk
-                      </small>
-                    </div>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 05
-                </small>
-                <h4>
-                  QR check-in
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="4" aria-label="Inspect QR check-in screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="5">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Your turn, at a glance
-                    </h3>
-                    <div className="oc-token">
-                      <small>
-                        ESTIMATED WAIT
-                      </small>
-                      <b>
-                        25 min
-                      </b>
-                      <small>
-                        General Medicine
-                      </small>
-                    </div>
-                    <div className="oc-flex">
-                      <div className="oc-mcard oc-soft">
-                        <b>
-                          18
-                        </b>
-                        <small>
-                          Now serving
-                        </small>
-                      </div>
-                      <div className="oc-mcard oc-soft">
-                        <b>
-                          24
-                        </b>
-                        <small>
-                          Your token
-                        </small>
-                      </div>
-                    </div>
-                    <div className="oc-progress">
-                      <i />
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Room 03
-                      </b>
-                      <small>
-                        Collect your paper parchi before consultation
-                      </small>
-                    </div>
-                    <p>
-                      Wait times may change. The registration desk can help.
-                    </p>
-                  </div>
-                  <div className="oc-bottom">
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                        </svg>
-                      </b>
-                      Home
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <rect x="4" y="5" width="16" height="16" rx="3" />
-                          <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                        </svg>
-                      </b>
-                      Visits
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="12" r="9" />
-                          <path d="M12 7v5l3 2" />
-                        </svg>
-                      </b>
-                      Queue
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                          <path d="M14 3v6h6M8 13h8M8 17h6" />
-                        </svg>
-                      </b>
-                      Records
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="8" r="4" />
-                          <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                        </svg>
-                      </b>
-                      Profile
-                    </span>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 06
-                </small>
-                <h4>
-                  Your turn, at a glance
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="5" aria-label="Inspect Your turn, at a glance screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="6">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Keep your parchi close
-                    </h3>
-                    <div className="oc-document">
-                      <b>
-                        OPD PARCHI
-                      </b>
-                      <p>
-                        Visit ID: OPD-0024
-                      </p>
-                      <i />
-                      <i />
-                      <i />
-                      <i />
-                    </div>
-                    <p>
-                      Save a photo for reference. Bring the original parchi to your visit.
-                    </p>
-                    <button className="oc-primary" data-demo="">
-                      Save a parchi photo
-                    </button>
-                    <div className="oc-mcard">
-                      <b>
-                        Upload from gallery
-                      </b>
-                      <small>
-                        Add a photo when you need it
-                      </small>
-                    </div>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 07
-                </small>
-                <h4>
-                  Smart parchi
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="6" aria-label="Inspect Smart parchi screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="7">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Your visit, step by step
-                    </h3>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        ✓ Registration
-                      </b>
-                      <small>
-                        Complete
-                      </small>
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        ✓ Consultation
-                      </b>
-                      <small>
-                        Complete
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        03 · Diagnostic tests
-                      </b>
-                      <small>
-                        If prescribed · Find the lab
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        04 · Pharmacy
-                      </b>
-                      <small>
-                        If prescribed · Find the counter
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        05 · Visit summary
-                      </b>
-                      <small>
-                        Review records
-                      </small>
-                    </div>
-                  </div>
-                  <div className="oc-bottom">
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                        </svg>
-                      </b>
-                      Home
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <rect x="4" y="5" width="16" height="16" rx="3" />
-                          <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                        </svg>
-                      </b>
-                      Visits
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="12" r="9" />
-                          <path d="M12 7v5l3 2" />
-                        </svg>
-                      </b>
-                      Queue
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                          <path d="M14 3v6h6M8 13h8M8 17h6" />
-                        </svg>
-                      </b>
-                      Records
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="8" r="4" />
-                          <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                        </svg>
-                      </b>
-                      Profile
-                    </span>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 08
-                </small>
-                <h4>
-                  Hospital journey
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="7" aria-label="Inspect Hospital journey screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="8">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Find your next stop
-                    </h3>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        Diagnostic lab
-                      </b>
-                      <small>
-                        Ground floor · Lab 02
-                      </small>
-                    </div>
-                    <div className="oc-artbox">
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
-                        <circle cx="12" cy="10" r="2.5" />
-                      </svg>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Pharmacy
-                      </b>
-                      <small>
-                        Ground floor · Counter 04
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Bring original parchi
-                      </b>
-                      <small>
-                        Staff can help confirm the next step
-                      </small>
-                    </div>
-                    <p>
-                      Follow your paper parchi for tests and medicines.
-                    </p>
-                    <button className="oc-primary" data-demo="">
-                      Find this counter
-                    </button>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 09
-                </small>
-                <h4>
-                  Lab & pharmacy
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="8" aria-label="Inspect Lab & pharmacy screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
-              <article className="oc-tile" data-screen="9">
-                <div className="oc-phone">
-                  <div className="oc-notch" />
-                  <div className="oc-sys">
-                    <span>
-                      9:41
-                    </span>
-                    <span>
-                      ● ▰
-                    </span>
-                  </div>
-                  <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                    <div className="oc-micro">
-                      ‹ OPD Saathi
-                    </div>
-                    <h3>
-                      Your visit documents
-                    </h3>
-                    <div className="oc-field">
-                      Search your visits
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        07 Dec 2026
-                      </b>
-                      <small>
-                        General Medicine · Prescription copy
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        18 Oct 2026
-                      </b>
-                      <small>
-                        Previous OPD visit
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Lab reports
-                      </b>
-                      <small>
-                        Available when shared by the hospital
-                      </small>
-                    </div>
-                    <div className="oc-mcard">
-                      <b>
-                        Manage family visits
-                      </b>
-                      <small>
-                        Family and accessibility options
-                      </small>
-                    </div>
-                  </div>
-                  <div className="oc-bottom">
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                        </svg>
-                      </b>
-                      Home
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <rect x="4" y="5" width="16" height="16" rx="3" />
-                          <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                        </svg>
-                      </b>
-                      Visits
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="12" r="9" />
-                          <path d="M12 7v5l3 2" />
-                        </svg>
-                      </b>
-                      Queue
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                          <path d="M14 3v6h6M8 13h8M8 17h6" />
-                        </svg>
-                      </b>
-                      Records
-                    </span>
-                    <span>
-                      <b>
-                        <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                          <circle cx="12" cy="8" r="4" />
-                          <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                        </svg>
-                      </b>
-                      Profile
-                    </span>
-                  </div>
-                </div>
-                <small>
-                  SCREEN 10
-                </small>
-                <h4>
-                  Your visit documents
-                </h4>
-                <button className="oc-screen-expand" data-open-screen="9" aria-label="Inspect Your visit documents screen">
-                  {"Inspect screen "}
-                  <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="10" cy="10" r="6" />
-                    <path d="m15 15 6 6M10 7v6M7 10h6" />
-                  </svg>
-                </button>
-              </article>
+            <article className="oc-tile" data-screen="0">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-01.webp" alt="Splash, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-01.webp" alt="Splash, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 01
+              </small>
+              <h4>
+                Splash
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="0" aria-label="Inspect Splash screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="1">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-02.webp" alt="Choose language, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-02.webp" alt="Choose language, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 02
+              </small>
+              <h4>
+                Choose language
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="1" aria-label="Inspect Choose language screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="2">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-03.webp" alt="Mobile number, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-03.webp" alt="Mobile number, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 03
+              </small>
+              <h4>
+                Mobile number
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="2" aria-label="Inspect Mobile number screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="3">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-04.webp" alt="Verify OTP, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-04.webp" alt="Verify OTP, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 04
+              </small>
+              <h4>
+                Verify OTP
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="3" aria-label="Inspect Verify OTP screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="4">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-05.webp" alt="Home, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-05.webp" alt="Home, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 05
+              </small>
+              <h4>
+                Home
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="4" aria-label="Inspect Home screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="5">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-06.webp" alt="Book token: hospital and department, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-06.webp" alt="Book token: hospital and department, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 06
+              </small>
+              <h4>
+                Book token: hospital and department
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="5" aria-label="Inspect Book token: hospital and department screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="6">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-07.webp" alt="Book token: who is visiting, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-07.webp" alt="Book token: who is visiting, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 07
+              </small>
+              <h4>
+                Book token: who is visiting
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="6" aria-label="Inspect Book token: who is visiting screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="7">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-08.webp" alt="Book token: review, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-08.webp" alt="Book token: review, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 08
+              </small>
+              <h4>
+                Book token: review
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="7" aria-label="Inspect Book token: review screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="8">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-09.webp" alt="Token confirmed, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-09.webp" alt="Token confirmed, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 09
+              </small>
+              <h4>
+                Token confirmed
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="8" aria-label="Inspect Token confirmed screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="9">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-10.webp" alt="Live queue, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-10.webp" alt="Live queue, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 10
+              </small>
+              <h4>
+                Live queue
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="9" aria-label="Inspect Live queue screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="10">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-11.webp" alt="Check in, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-11.webp" alt="Check in, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 11
+              </small>
+              <h4>
+                Check in
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="10" aria-label="Inspect Check in screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="11">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-12.webp" alt="Your turn, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-12.webp" alt="Your turn, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 12
+              </small>
+              <h4>
+                Your turn
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="11" aria-label="Inspect Your turn screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="12">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-13.webp" alt="After consultation, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-13.webp" alt="After consultation, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 13
+              </small>
+              <h4>
+                After consultation
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="12" aria-label="Inspect After consultation screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="13">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-14.webp" alt="Records, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-14.webp" alt="Records, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 14
+              </small>
+              <h4>
+                Records
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="13" aria-label="Inspect Records screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="14">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/lo-ios-15.webp" alt="Profile, iOS low-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/lo-android-15.webp" alt="Profile, Android low-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 15
+              </small>
+              <h4>
+                Profile
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="14" aria-label="Inspect Profile screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
             </div>
           </div>
         </div>
@@ -3109,20 +2521,28 @@ export default function OpdSaathiContent() {
           </div>
         </div>
       </section>
-      <section id="screens">
+      <section id="screens" data-platform="ios">
         <div className="oc-wrap">
           <div className="oc-eyebrow">
             16 / High-fidelity app screens
           </div>
           <div className="oc-head">
             <h2>
-              Ten screens.
+              Fifteen screens.
               <br />
               One thoughtful journey.
             </h2>
             <p>
-              The core experience, from choosing a hospital to keeping visit documents. Inspect any screen or follow the walkthrough to explore the design.
+              The full patient journey, from choosing a language to keeping visit documents, designed in Figma for iOS and Android. Switch platforms, inspect any screen or follow the walkthrough.
             </p>
+          </div>
+          <div className="oc-platform-toggle" role="group" aria-label="Show screens for">
+            <button type="button" data-set-platform="ios" aria-pressed="true">
+              iOS · iPhone 16
+            </button>
+            <button type="button" data-set-platform="android" aria-pressed="false">
+              Android · Pixel
+            </button>
           </div>
           <div className="oc-prototype-callout">
             <div>
@@ -3130,7 +2550,7 @@ export default function OpdSaathiContent() {
                 Follow the visit, one step at a time.
               </h3>
               <p>
-                Open a larger view of the ten core screens and explore the design decisions behind each one.
+                Open a larger view of all 15 screens and explore the design decisions behind each one.
               </p>
             </div>
             <button className="oc-btn" data-walkthrough="">
@@ -3143,119 +2563,17 @@ export default function OpdSaathiContent() {
           </div>
           <div className="oc-screens">
             <article className="oc-tile" data-screen="0">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro oc-green">
-                    <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M12 5v14M5 12h14" />
-                    </svg>
-                    {" OPD Saathi"}
-                  </div>
-                  <h3>
-                    Hello,
-                    <br />
-                    Rahul.
-                  </h3>
-                  <p>
-                    Let’s plan your OPD visit.
-                  </p>
-                  <div className="oc-token">
-                    <strong>
-                      Book OPD token
-                    </strong>
-                    <br />
-                    <small>
-                      Choose a hospital and department
-                    </small>
-                  </div>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      Your upcoming visit
-                    </b>
-                    <small>
-                      General Medicine · Token 24
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Choose a hospital
-                    </b>
-                    <small>
-                      Explore departments
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Your visit documents
-                    </b>
-                    <small>
-                      Visit history
-                    </small>
-                  </div>
-                </div>
-                <div className="oc-bottom">
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                      </svg>
-                    </b>
-                    Home
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="4" y="5" width="16" height="16" rx="3" />
-                        <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                      </svg>
-                    </b>
-                    Visits
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 7v5l3 2" />
-                      </svg>
-                    </b>
-                    Queue
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                        <path d="M14 3v6h6M8 13h8M8 17h6" />
-                      </svg>
-                    </b>
-                    Records
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                      </svg>
-                    </b>
-                    Profile
-                  </span>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-01.webp" alt="Splash, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-01.webp" alt="Splash, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 01
               </small>
               <h4>
-                Home
+                Splash
               </h4>
-              <button className="oc-screen-expand" data-open-screen="0" aria-label="Inspect Home screen">
+              <button className="oc-screen-expand" data-open-screen="0" aria-label="Inspect Splash screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3264,70 +2582,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="1">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Choose a hospital
-                  </h3>
-                  <div className="oc-field">
-                    Search hospital or district
-                  </div>
-                  <div className="oc-chips">
-                    <span className="oc-selected">
-                      Nearby
-                    </span>
-                    <span>
-                      All hospitals
-                    </span>
-                  </div>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      District Hospital, Solan
-                    </b>
-                    <small>
-                      Sample hospital · General OPD
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Regional Hospital
-                    </b>
-                    <small>
-                      General OPD
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Government Medical College
-                    </b>
-                    <small>
-                      Specialty departments
-                    </small>
-                  </div>
-                  <button className="oc-primary" data-demo="">
-                    Choose hospital
-                  </button>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-02.webp" alt="Choose language, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-02.webp" alt="Choose language, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 02
               </small>
               <h4>
-                Find hospital
+                Choose language
               </h4>
-              <button className="oc-screen-expand" data-open-screen="1" aria-label="Inspect Find hospital screen">
+              <button className="oc-screen-expand" data-open-screen="1" aria-label="Inspect Choose language screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3336,75 +2601,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="2">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Book OPD token
-                  </h3>
-                  <div className="oc-label">
-                    Patient
-                  </div>
-                  <div className="oc-field">
-                    Rahul Sharma · Self
-                  </div>
-                  <div className="oc-label">
-                    Department
-                  </div>
-                  <div className="oc-field">
-                    General Medicine
-                  </div>
-                  <div className="oc-label">
-                    Reason for visit (optional)
-                  </div>
-                  <div className="oc-field">
-                    What brings you in today?
-                  </div>
-                  <div className="oc-label">
-                    Preferred arrival window
-                  </div>
-                  <div className="oc-chips">
-                    <span className="oc-selected">
-                      07 Dec
-                    </span>
-                    <span>
-                      08 Dec
-                    </span>
-                  </div>
-                  <div className="oc-chips">
-                    <span className="oc-selected">
-                      10–11 AM
-                    </span>
-                    <span>
-                      11–12 PM
-                    </span>
-                  </div>
-                  <p>
-                    Your arrival window is not a consultation time.
-                  </p>
-                  <button className="oc-primary" data-demo="">
-                    Reserve my token
-                  </button>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-03.webp" alt="Mobile number, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-03.webp" alt="Mobile number, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 03
               </small>
               <h4>
-                Book OPD token
+                Mobile number
               </h4>
-              <button className="oc-screen-expand" data-open-screen="2" aria-label="Inspect Book OPD token screen">
+              <button className="oc-screen-expand" data-open-screen="2" aria-label="Inspect Mobile number screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3413,65 +2620,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="3">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Your visit is planned
-                  </h3>
-                  <div className="oc-token">
-                    <small>
-                      VISIT BOOKED
-                    </small>
-                    <b>
-                      24
-                    </b>
-                    <small>
-                      General Medicine
-                    </small>
-                  </div>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      07 Dec · 10–11 AM
-                    </b>
-                    <small>
-                      District Hospital, Solan
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Visit reference
-                    </b>
-                    <small>
-                      OPD-0024
-                    </small>
-                  </div>
-                  <button className="oc-primary" data-demo="">
-                    Check in at the hospital
-                  </button>
-                  <p>
-                    Check in on arrival. Consultation time may vary.
-                  </p>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-04.webp" alt="Verify OTP, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-04.webp" alt="Verify OTP, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 04
               </small>
               <h4>
-                Digital token
+                Verify OTP
               </h4>
-              <button className="oc-screen-expand" data-open-screen="3" aria-label="Inspect Digital token screen">
+              <button className="oc-screen-expand" data-open-screen="3" aria-label="Inspect Verify OTP screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3480,54 +2639,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="4">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Check in at the hospital
-                  </h3>
-                  <p>
-                    Scan the QR code at the registration desk.
-                  </p>
-                  <div className="oc-artbox" style={{ height: "145px", background: "#173e36", color: "white" }}>
-                    <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3M3 12h18" />
-                    </svg>
-                  </div>
-                  <p>
-                    Keep the hospital’s code inside the frame.
-                  </p>
-                  <button className="oc-primary" data-demo="">
-                    Use my visit code
-                  </button>
-                  <div className="oc-mcard">
-                    <b>
-                      Need a hand?
-                    </b>
-                    <small>
-                      Ask at the registration desk
-                    </small>
-                  </div>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-05.webp" alt="Home, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-05.webp" alt="Home, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 05
               </small>
               <h4>
-                QR check-in
+                Home
               </h4>
-              <button className="oc-screen-expand" data-open-screen="4" aria-label="Inspect QR check-in screen">
+              <button className="oc-screen-expand" data-open-screen="4" aria-label="Inspect Home screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3536,121 +2658,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="5">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Your turn, at a glance
-                  </h3>
-                  <div className="oc-token">
-                    <small>
-                      ESTIMATED WAIT
-                    </small>
-                    <b>
-                      25 min
-                    </b>
-                    <small>
-                      General Medicine
-                    </small>
-                  </div>
-                  <div className="oc-flex">
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        18
-                      </b>
-                      <small>
-                        Now serving
-                      </small>
-                    </div>
-                    <div className="oc-mcard oc-soft">
-                      <b>
-                        24
-                      </b>
-                      <small>
-                        Your token
-                      </small>
-                    </div>
-                  </div>
-                  <div className="oc-progress">
-                    <i />
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Room 03
-                    </b>
-                    <small>
-                      Collect your paper parchi before consultation
-                    </small>
-                  </div>
-                  <p>
-                    Wait times may change. The registration desk can help.
-                  </p>
-                </div>
-                <div className="oc-bottom">
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                      </svg>
-                    </b>
-                    Home
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="4" y="5" width="16" height="16" rx="3" />
-                        <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                      </svg>
-                    </b>
-                    Visits
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 7v5l3 2" />
-                      </svg>
-                    </b>
-                    Queue
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                        <path d="M14 3v6h6M8 13h8M8 17h6" />
-                      </svg>
-                    </b>
-                    Records
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                      </svg>
-                    </b>
-                    Profile
-                  </span>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-06.webp" alt="Book token: hospital and department, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-06.webp" alt="Book token: hospital and department, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 06
               </small>
               <h4>
-                Your turn, at a glance
+                Book token: hospital and department
               </h4>
-              <button className="oc-screen-expand" data-open-screen="5" aria-label="Inspect Your turn, at a glance screen">
+              <button className="oc-screen-expand" data-open-screen="5" aria-label="Inspect Book token: hospital and department screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3659,58 +2677,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="6">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Keep your parchi close
-                  </h3>
-                  <div className="oc-document">
-                    <b>
-                      OPD PARCHI
-                    </b>
-                    <p>
-                      Visit ID: OPD-0024
-                    </p>
-                    <i />
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <p>
-                    Save a photo for reference. Bring the original parchi to your visit.
-                  </p>
-                  <button className="oc-primary" data-demo="">
-                    Save a parchi photo
-                  </button>
-                  <div className="oc-mcard">
-                    <b>
-                      Upload from gallery
-                    </b>
-                    <small>
-                      Add a photo when you need it
-                    </small>
-                  </div>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-07.webp" alt="Book token: who is visiting, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-07.webp" alt="Book token: who is visiting, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 07
               </small>
               <h4>
-                Smart parchi
+                Book token: who is visiting
               </h4>
-              <button className="oc-screen-expand" data-open-screen="6" aria-label="Inspect Smart parchi screen">
+              <button className="oc-screen-expand" data-open-screen="6" aria-label="Inspect Book token: who is visiting screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3719,118 +2696,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="7">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Your visit, step by step
-                  </h3>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      ✓ Registration
-                    </b>
-                    <small>
-                      Complete
-                    </small>
-                  </div>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      ✓ Consultation
-                    </b>
-                    <small>
-                      Complete
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      03 · Diagnostic tests
-                    </b>
-                    <small>
-                      If prescribed · Find the lab
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      04 · Pharmacy
-                    </b>
-                    <small>
-                      If prescribed · Find the counter
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      05 · Visit summary
-                    </b>
-                    <small>
-                      Review records
-                    </small>
-                  </div>
-                </div>
-                <div className="oc-bottom">
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                      </svg>
-                    </b>
-                    Home
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="4" y="5" width="16" height="16" rx="3" />
-                        <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                      </svg>
-                    </b>
-                    Visits
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 7v5l3 2" />
-                      </svg>
-                    </b>
-                    Queue
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                        <path d="M14 3v6h6M8 13h8M8 17h6" />
-                      </svg>
-                    </b>
-                    Records
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                      </svg>
-                    </b>
-                    Profile
-                  </span>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-08.webp" alt="Book token: review, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-08.webp" alt="Book token: review, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 08
               </small>
               <h4>
-                Hospital journey
+                Book token: review
               </h4>
-              <button className="oc-screen-expand" data-open-screen="7" aria-label="Inspect Hospital journey screen">
+              <button className="oc-screen-expand" data-open-screen="7" aria-label="Inspect Book token: review screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3839,68 +2715,17 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="8">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Find your next stop
-                  </h3>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      Diagnostic lab
-                    </b>
-                    <small>
-                      Ground floor · Lab 02
-                    </small>
-                  </div>
-                  <div className="oc-artbox">
-                    <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
-                      <circle cx="12" cy="10" r="2.5" />
-                    </svg>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Pharmacy
-                    </b>
-                    <small>
-                      Ground floor · Counter 04
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Bring original parchi
-                    </b>
-                    <small>
-                      Staff can help confirm the next step
-                    </small>
-                  </div>
-                  <p>
-                    Follow your paper parchi for tests and medicines.
-                  </p>
-                  <button className="oc-primary" data-demo="">
-                    Find this counter
-                  </button>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-09.webp" alt="Token confirmed, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-09.webp" alt="Token confirmed, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 09
               </small>
               <h4>
-                Lab & pharmacy
+                Token confirmed
               </h4>
-              <button className="oc-screen-expand" data-open-screen="8" aria-label="Inspect Lab & pharmacy screen">
+              <button className="oc-screen-expand" data-open-screen="8" aria-label="Inspect Token confirmed screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -3909,113 +2734,112 @@ export default function OpdSaathiContent() {
               </button>
             </article>
             <article className="oc-tile" data-screen="9">
-              <div className="oc-phone">
-                <div className="oc-notch" />
-                <div className="oc-sys">
-                  <span>
-                    9:41
-                  </span>
-                  <span>
-                    ● ▰
-                  </span>
-                </div>
-                <div className="oc-phone-content" tabIndex={0} aria-label="Scrollable app screen">
-                  <div className="oc-micro">
-                    ‹ OPD Saathi
-                  </div>
-                  <h3>
-                    Your visit documents
-                  </h3>
-                  <div className="oc-field">
-                    Search your visits
-                  </div>
-                  <div className="oc-mcard oc-soft">
-                    <b>
-                      07 Dec 2026
-                    </b>
-                    <small>
-                      General Medicine · Prescription copy
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      18 Oct 2026
-                    </b>
-                    <small>
-                      Previous OPD visit
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Lab reports
-                    </b>
-                    <small>
-                      Available when shared by the hospital
-                    </small>
-                  </div>
-                  <div className="oc-mcard">
-                    <b>
-                      Manage family visits
-                    </b>
-                    <small>
-                      Family and accessibility options
-                    </small>
-                  </div>
-                </div>
-                <div className="oc-bottom">
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z" />
-                      </svg>
-                    </b>
-                    Home
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <rect x="4" y="5" width="16" height="16" rx="3" />
-                        <path d="M8 3v4M16 3v4M4 11h16M8 15h3" />
-                      </svg>
-                    </b>
-                    Visits
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M12 7v5l3 2" />
-                      </svg>
-                    </b>
-                    Queue
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z" />
-                        <path d="M14 3v6h6M8 13h8M8 17h6" />
-                      </svg>
-                    </b>
-                    Records
-                  </span>
-                  <span>
-                    <b>
-                      <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
-                        <circle cx="12" cy="8" r="4" />
-                        <path d="M4 21v-2a8 8 0 0 1 16 0v2" />
-                      </svg>
-                    </b>
-                    Profile
-                  </span>
-                </div>
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-10.webp" alt="Live queue, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-10.webp" alt="Live queue, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
               </div>
               <small>
                 SCREEN 10
               </small>
               <h4>
-                Your visit documents
+                Live queue
               </h4>
-              <button className="oc-screen-expand" data-open-screen="9" aria-label="Inspect Your visit documents screen">
+              <button className="oc-screen-expand" data-open-screen="9" aria-label="Inspect Live queue screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="10">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-11.webp" alt="Check in, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-11.webp" alt="Check in, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 11
+              </small>
+              <h4>
+                Check in
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="10" aria-label="Inspect Check in screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="11">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-12.webp" alt="Your turn, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-12.webp" alt="Your turn, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 12
+              </small>
+              <h4>
+                Your turn
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="11" aria-label="Inspect Your turn screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="12">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-13.webp" alt="After consultation, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-13.webp" alt="After consultation, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 13
+              </small>
+              <h4>
+                After consultation
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="12" aria-label="Inspect After consultation screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="13">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-14.webp" alt="Records, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-14.webp" alt="Records, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 14
+              </small>
+              <h4>
+                Records
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="13" aria-label="Inspect Records screen">
+                {"Inspect screen "}
+                <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6" />
+                  <path d="m15 15 6 6M10 7v6M7 10h6" />
+                </svg>
+              </button>
+            </article>
+            <article className="oc-tile" data-screen="14">
+              <div className="oc-phone oc-shot">
+                <img data-p="ios" src="/work/opd-saathi/screens/hi-ios-15.webp" alt="Profile, iOS high-fidelity screen" width={590} height={1278} loading="lazy" decoding="async" />
+                <img data-p="android" src="/work/opd-saathi/screens/hi-android-15.webp" alt="Profile, Android high-fidelity screen" width={618} height={1376} loading="lazy" decoding="async" />
+              </div>
+              <small>
+                SCREEN 15
+              </small>
+              <h4>
+                Profile
+              </h4>
+              <button className="oc-screen-expand" data-open-screen="14" aria-label="Inspect Profile screen">
                 {"Inspect screen "}
                 <svg className="oc-icon" viewBox="0 0 24 24" aria-hidden="true">
                   <circle cx="10" cy="10" r="6" />
@@ -4024,9 +2848,6 @@ export default function OpdSaathiContent() {
               </button>
             </article>
           </div>
-          <p className="oc-note">
-            Concept screens with fictional patient data, illustrative locations and estimated times. Buttons in the gallery demonstrate design only; they do not contact hospitals.
-          </p>
         </div>
       </section>
       <section className="oc-white" id="native">

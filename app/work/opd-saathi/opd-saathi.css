@@ -47,3 +47,13 @@ html[data-theme="dark"] .opd-cs .oc-ia-full{background:#fff;border-color:#22312e
 @media (max-width:820px){.opd-cs .oc-native-specs.oc-two{grid-template-columns:1fr}}
 @media (max-width:680px){.opd-cs .oc-native-fig{padding:12px;border-radius:12px}}
 html[data-theme="dark"] .opd-cs .oc-native-fig{background:#f6f9f8;border-color:#22312e}
+
+/* Figma screens in sections 14 and 16 */
+.opd-cs .oc-phone.oc-shot{display:block;height:auto;padding:0;border:0;border-radius:26px;overflow:hidden;background:#fff;filter:none;box-shadow:0 0 0 1px #d7e0d9,0 13px 27px #214c3b14;max-width:262px}
+.opd-cs .oc-phone.oc-shot img{display:block;width:100%;height:auto}
+.opd-cs [data-platform="android"] .oc-shot img[data-p="ios"],.opd-cs [data-platform="ios"] .oc-shot img[data-p="android"]{display:none}
+.opd-cs .oc-wireframe .oc-phone.oc-shot{border-radius:22px;box-shadow:0 0 0 1px #c9d2ca}
+.opd-cs .oc-dialog-device .oc-phone.oc-shot{max-width:300px;height:auto;padding:0;border:0;border-radius:30px}
+.opd-cs .oc-platform-toggle{display:inline-flex;gap:4px;padding:4px;margin:-15px 0 28px;background:#e6eeeb;border-radius:999px}
+.opd-cs .oc-platform-toggle button{border:0;background:transparent;border-radius:999px;padding:9px 18px;min-height:40px;font-size:13px;font-weight:600;color:#3f5a55}
+.opd-cs .oc-platform-toggle button[aria-pressed="true"]{background:#fff;color:var(--teal);box-shadow:0 1px 3px #0b2c2620}
