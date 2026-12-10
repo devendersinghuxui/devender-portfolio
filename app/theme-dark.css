@@ -146,3 +146,6 @@ html[data-theme="dark"] .opd-cs .oc-story-expand:hover{background:#16241f}
 html[data-theme="dark"] .opd-cs .oc-survey svg text{fill:#a9bcb7}
 html[data-theme="dark"] .opd-cs .oc-survey svg text:first-of-type{fill:#eef4f2}
 html[data-theme="dark"] .opd-cs .oc-survey svg path[stroke="#edf0eb"]{stroke:#1f2e2a}
+
+html[data-theme="dark"] .footer-status{background:#1b1a30;border-color:var(--line)}
+html[data-theme="dark"] .footer-wordmark{color:#232140}

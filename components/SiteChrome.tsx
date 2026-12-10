@@ -3,10 +3,26 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { Check, Copy, Mail, Plus, X } from "lucide-react";
+import {
+  ArrowUp,
+  Check,
+  Compass,
+  Copy,
+  Flag,
+  Globe,
+  HeartPulse,
+  LayoutDashboard,
+  LayoutGrid,
+  Mail,
+  Plus,
+  UserRound,
+  UtensilsCrossed,
+  X,
+} from "lucide-react";
 import FooterTrail from "@/components/FooterTrail";
 import Magnetic from "@/components/Magnetic";
 import ThemeToggle from "@/components/ThemeToggle";
+import { SOCIAL_LINKS } from "@/components/SocialLinks";
 
 const EMAIL = "devendersinghuxui@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/devender-singh-ux/";
@@ -379,6 +395,22 @@ export function MotionLayer() {
   );
 }
 
+type FooterLink = [string, string, typeof Mail];
+
+const FOOTER_WORK: FooterLink[] = [
+  ["/work/opd-saathi", "OPD Saathi", HeartPulse],
+  ["/work/allaypay", "AllayPay Portal", LayoutDashboard],
+  ["/work/allaypay-website", "AllayPay Website", Globe],
+  ["/work/foodieland", "Foodieland", UtensilsCrossed],
+  ["/work/golfvx", "Golf VX", Flag],
+];
+
+const FOOTER_EXPLORE: FooterLink[] = [
+  ["/#work", "All work", LayoutGrid],
+  ["/#about", "About", UserRound],
+  ["/#approach", "Approach", Compass],
+];
+
 export function Footer() {
   return (
     <footer id="contact">
@@ -391,17 +423,83 @@ export function Footer() {
         </div>
         <ContactButton magnetic>Start a conversation</ContactButton>
       </div>
-      <div className="footer-bottom">
-        <Link className="footer-name" href="/">
-          Devender Singh<span>UX/UI &amp; Product Design</span>
-        </Link>
-        <a href={LINKEDIN} target="_blank" rel="noreferrer">
-          LinkedIn
-        </a>
-        <a href="#top" className="back-top">
-          Back to top <Plus size={15} />
-        </a>
-        <span>© {new Date().getFullYear()}</span>
+      <div className="footer-main">
+        <div className="footer-brand">
+          <Link className="footer-logo" href="/" aria-label="Devender Singh, home">
+            <span className="ds-mark">
+              ds<span>.</span>
+            </span>
+            <span>Devender Singh</span>
+          </Link>
+          <p className="footer-tagline">Thoughtful UX. Clear interfaces.</p>
+          <p className="footer-about">
+            Senior UX/UI designer shaping clear digital experiences for SaaS, B2B, fintech and public-service
+            products. Designing since 2019.
+          </p>
+          <span className="footer-status">
+            <i aria-hidden="true" />
+            Open to UX/UI roles
+          </span>
+          <small className="footer-copy">© 2019–{new Date().getFullYear()} Devender Singh</small>
+        </div>
+        <nav className="footer-cols" aria-label="Footer">
+          <div>
+            <h3>Case studies</h3>
+            <ul>
+              {FOOTER_WORK.map(([href, label, Icon]) => (
+                <li key={href}>
+                  <Link href={href}>
+                    <Icon aria-hidden="true" />
+                    {label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <ul>
+              {FOOTER_EXPLORE.map(([href, label, Icon]) => (
+                <li key={href}>
+                  <Link href={href}>
+                    <Icon aria-hidden="true" />
+                    {label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <a href={`mailto:${EMAIL}`}>
+                  <Mail aria-hidden="true" />
+                  Email me
+                </a>
+              </li>
+              <li>
+                <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
+                  <ArrowUp aria-hidden="true" />
+                  Back to top
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3>Connect</h3>
+            <ul>
+              {SOCIAL_LINKS.map(({ label, href, path }) => (
+                <li key={label}>
+                  <a href={href} target="_blank" rel="noreferrer">
+                    <svg className="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d={path} />
+                    </svg>
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div className="footer-wordmark" aria-hidden="true">
+        Devender<span>.</span>
       </div>
     </footer>
   );
