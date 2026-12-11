@@ -5,8 +5,6 @@ import { useState } from "react";
 import { Grid2x2, Layers, List, PenTool, Plus, Search, Sparkles } from "lucide-react";
 import { ContactButton, Footer, Header, MotionLayer, RevealHeading } from "@/components/SiteChrome";
 import Interface, { type InterfaceSlug } from "@/components/Interface";
-import AllayPayArt from "@/components/AllayPayArt";
-import FoodielandArt from "@/components/FoodielandArt";
 import SocialLinks from "@/components/SocialLinks";
 import Magnetic from "@/components/Magnetic";
 
@@ -67,6 +65,13 @@ function cardLabel(slug: InterfaceSlug) {
   if (slug === "foodieland") return "FRONT-END DEVELOPMENT";
   return "CASE STUDY";
 }
+
+// Work cards that show a design image instead of the coded preview
+const CARD_IMAGES: Partial<Record<string, string>> = {
+  allaypay: "/work/cards/allaypay-portal.webp",
+  "allaypay-website": "/work/cards/allaypay-website.webp",
+  foodieland: "/work/cards/foodieland.webp",
+};
 
 export default function Home() {
   const [view, setView] = useState<"grid" | "list">("grid");
@@ -267,24 +272,26 @@ export default function Home() {
                 href={`/work/${p.slug}`}
                 data-cursor="VIEW"
               >
-                <div
-                  className={`project-visual${p.slug.startsWith("allaypay") ? " has-art" : ""}${p.slug === "foodieland" ? " has-art fl-card" : ""}`}
-                  style={{ ["--project-color" as string]: p.color }}
-                >
-                  {p.slug === "allaypay" ? (
-                    <AllayPayArt focus="portal" />
-                  ) : p.slug === "allaypay-website" ? (
-                    <AllayPayArt focus="website" />
-                  ) : p.slug === "foodieland" ? (
-                    <FoodielandArt />
-                  ) : (
+                {CARD_IMAGES[p.slug] ? (
+                  <div className="project-visual has-image" style={{ ["--project-color" as string]: p.color }}>
+                    <img
+                      src={CARD_IMAGES[p.slug]}
+                      alt={`${p.name} design preview`}
+                      width={1600}
+                      height={1200}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                ) : (
+                  <div className="project-visual" style={{ ["--project-color" as string]: p.color }}>
                     <Interface slug={p.slug} />
-                  )}
-                  <span className="card-label">{cardLabel(p.slug)}</span>
-                  <span className="card-open">
-                    <Plus size={23} />
-                  </span>
-                </div>
+                    <span className="card-label">{cardLabel(p.slug)}</span>
+                    <span className="card-open">
+                      <Plus size={23} />
+                    </span>
+                  </div>
+                )}
                 <div className="project-info">
                   <span className="project-category">{p.category}</span>
                   <div className="project-title-row">
